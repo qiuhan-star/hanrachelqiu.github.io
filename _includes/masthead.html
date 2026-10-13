@@ -14,7 +14,9 @@
             {% endunless %}
           {% endfor %}
         </ul>
-        <ul class="hidden-links hidden"></ul>
+        <ul class="hidden-links hidden">
+          <li><a href="{{ '/' | absolute_url }}"><span data-lang="en">Home</span><span data-lang="zh">首页</span><span data-lang="ko">홈</span></a></li>
+        </ul>
       </nav>
       {% for link in site.data.navigation.main %}
         {% if link.children %}
@@ -235,6 +237,23 @@
   .masthead,
   .masthead__inner-wrap {
     overflow: visible;
+  }
+
+  /* ===== 手机窄屏（≤767px）：顶栏收纳为汉堡菜单，避免横向溢出 =====
+     长站点标题会同时挤爆顶栏并让 greedy-nav 脚本死循环，
+     因此手机上隐藏标题（首页入口移入汉堡菜单），收紧各控件间距。 */
+  @media (max-width: 767px) {
+    .greedy-nav { min-width: 96px; }
+    .greedy-nav .visible-links .masthead__menu-item--lg { display: none; }
+    .masthead__menu-item.dropdown { margin-left: 8px; }
+    .nav-more-btn { font-size: 15px; padding: 8px 8px; }
+    .lang-dd { margin-left: 8px; }
+    #langBtnLabel, .lang-dd__caret { display: none; }
+    .theme-toggle { margin-left: 6px; }
+    .greedy-nav .hidden-links { left: 0; right: auto; }
+    .greedy-nav .hidden-links:before,
+    .greedy-nav .hidden-links:after { display: none; }
+    .nav-more-menu { max-width: calc(100vw - 16px); }
   }
 </style>
 
