@@ -23,9 +23,11 @@ I completed my M.A. in Public Administration at the [School of Public Affairs](h
 
 I hold a B.S. degree in Public Service & Public Policy from [Arizona State University](https://www.asu.edu/) (2022) and a B.A. degree in Public Administration from [Hainan University](https://www.hainanu.edu.cn/) (2022), where my advisor was [Professor Haiying Lin](https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm).
 
-My research interests lie in public and nonprofit management, government transparency and accountability, digital government and GovTech, co-production and collaborative governance, and environmental governance. [**Read More**]({{ '/portfolio/' | absolute_url }})
+My research focuses on public and nonprofit management, citizen participation, and government accountability. I am particularly interested in how institutional arrangements, organizational practices, and policy interventions shape citizen engagement and public service delivery. [**Read More**]({{ '/portfolio/' | absolute_url }})
 
-I am always glad to discuss research collaboration and academic exchange. If you are interested in my work or would like to connect, please feel free to reach out to me at rachel.hanqiu@gmail.com!
+My work draws on behavioral public administration, survey and field experiments, and quantitative and computational methods.
+
+I welcome opportunities for international research collaboration and academic exchange. If you are interested in my work or would like to connect, please feel free to reach out to me at rachel.hanqiu@gmail.com!
 
 ## When I'm Not Working:
 - I am a fervent advocate for social justice and a firm believer in the transformative power of public service. Committed to public welfare, I am constantly seeking ways to contribute to my community and make a real difference.
@@ -74,9 +76,11 @@ I am always glad to discuss research collaboration and academic exchange. If you
 
 2022 年获[亚利桑那州立大学](https://www.asu.edu/)公共服务与公共政策理学学士与[海南大学](https://www.hainanu.edu.cn/)行政管理文学学士；海南大学期间，导师为[林海英教授](https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm)。
 
-我的研究兴趣包括公共与非营利组织管理、数字治理、政府透明度、共同生产以及环境治理。[**了解更多**]({{ '/portfolio/' | absolute_url }})
+我的研究聚焦公共与非营利组织管理、公民参与与政府问责。我尤其关注制度安排、组织实践与政策干预如何塑造公民参与和公共服务供给。[**了解更多**]({{ '/portfolio/' | absolute_url }})
 
-欢迎对上述研究感兴趣，或希望开展学术交流、探讨合作可能的同仁与我联系（邮箱：rachel.hanqiu@gmail.com）。
+我的研究路径结合了行为公共管理学、调查与田野实验，以及定量与计算方法。
+
+欢迎国际研究合作与学术交流的机会。如对我的研究感兴趣或希望联系，欢迎致信 rachel.hanqiu@gmail.com！
 
 ## 工作之外：
 - 我坚信社会公平，也看重公共服务的价值。出于对公共福祉的关切，我始终希望借助专业所长，为社群带来切实的改变。
@@ -125,9 +129,11 @@ I am always glad to discuss research collaboration and academic exchange. If you
 
 애리조나 주립대학교(Arizona State University, 2022)에서 공공서비스 및 공공정책 학사, 하이난대학교(海南大学, 2022)에서 행정관리 학사 학위를 받았으며, 지도교수는 린하이잉(林海英) 교수였습니다.
 
-저의 연구 관심 분야는 공공 및 비영리 조직 관리, 정부 투명성과 책무성, 디지털 정부와 GovTech, 공동생산 및 협력 거버넌스, 그리고 환경 거버넌스입니다. [**자세히 보기**]({{ '/portfolio/' | absolute_url }})
+제 연구는 공공 및 비영리 조직 관리, 시민 참여, 정부 책무성에 초점을 두고 있습니다. 특히 제도적 설계, 조직 관행, 정책 개입이 시민 참여와 공공서비스 제공에 어떤 영향을 미치는지에 큰 관심을 가지고 있습니다. [**자세히 보기**]({{ '/portfolio/' | absolute_url }})
 
-연구 협력과 학술 교류를 언제든 기꺼이 논의합니다. 제 연구에 관심이 있으시거나 연락을 원하시면 언제든 rachel.hanqiu@gmail.com으로 연락해 주세요!
+저의 연구는 행동 공공행정학, 설문 및 현장 실험, 그리고 정량적·계산적 방법론을 기반으로 합니다.
+
+국제 연구 협력과 학술 교류의 기회를 언제든 환영합니다. 제 연구에 관심이 있으시거나 연락을 원하시면 언제든 rachel.hanqiu@gmail.com으로 연락해 주세요!
 
 ## 연구 외 활동:
 - 저는 사회 정의의 열렬한 옹호자이며, 공공 서비스가 지닌 변화의 힘을 굳게 믿습니다. 공공 복지에 헌신하며, 지역사회에 실질적인 변화를 가져올 수 있는 방법을 끊임없이 모색합니다.
