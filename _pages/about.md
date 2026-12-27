@@ -40,12 +40,18 @@ I welcome opportunities for international research collaboration and academic ex
 <!-- 在此处添加你 2025–2026 的新动态（复制下面格式，去掉注释符号即可）： -->
 <!-- <span style="color: #888888;">**[MON. YEAR]**</span> 📌 **标题** >> [**View**](链接) -->
 
-<span style="color: #888888;">**[JUL. 2026]**</span> 🎤 **Academic Engagement:** *Presented two talks at the Chinese Sociological Association 2026 Annual Conference at Xi'an Jiaotong University:* >> [**Single vs. Multiple Agents**]({{ '/talks/2026-07-10-mobilization-entities' | absolute_url }}) >> [**Mobilized Giving and Voluntary Donation**]({{ '/talks/2026-07-10-mobilized-giving' | absolute_url }})
+<span style="color: #888888;">**[DEC. 2026]**</span> 🏆 **Academic Achievement:** *Received the **Second Prize** in the AgentSociety Research Challenge on AI Social Scientists, hosted by Tsinghua University, as the team leader of **Qizhen · Good Governance (启真·善治)**.*
 
-<span style="color: #888888;">**[APR. 2026]**</span> 🎤 **Academic Engagement:** *Delighted to present at the IRSPM 2026 Conference in Perth, Australia.* >> [**Conference Details**]({{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }})
+<span style="color: #888888;">**[OCT. 2026]**</span> 🎤 **Academic Engagement:** *Presented the paper "To Share or to Enclose? National Policy Mixes and the Openness of AI Research in the AGI Transition" at the 2026 Annual Conference of the Asian Association for Public Administration (AAPA), Nanyang Technological University, Singapore.*
+
+<span style="color: #888888;">**[2026]**</span> 📚 **Publication:** *Published "Vertical and Horizontal Accountability: Determinants of Government Transparency in China" in the **Asia Pacific Journal of Public Administration**.* >> [**DOI**](https://doi.org/10.1080/23276665.2026.2735397)
+
+<span style="color: #888888;">**[JUL. 2026]**</span> 🎤 **Academic Engagement:** *Presented research on citizen mobilization and voluntary giving at the 2026 Annual Conference of the Chinese Sociological Association, Xi'an Jiaotong University, China.* >> [**Single vs. Multiple Agents**]({{ '/talks/2026-07-10-mobilization-entities' | absolute_url }}) >> [**Mobilized Giving and Voluntary Donation**]({{ '/talks/2026-07-10-mobilized-giving' | absolute_url }})
 
 <details markdown="1">
 <summary>Show more</summary>
+
+<span style="color: #888888;">**[APR. 2026]**</span> 🎤 **Academic Engagement:** *Delighted to present at the IRSPM 2026 Conference in Perth, Australia.* >> [**Conference Details**]({{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }})
 
 <span style="color: #888888;">**[DEC. 2024]**</span> 📚 **Proud to be Invited to Review** AI & Public Affairs Education Article. Acknowledged as an 🌟 **“Excellent Reviewer”** 🌟. >> [**View Details**](https://www.webofscience.com/wos/author/record/LTM-0273-2024)
 
@@ -93,12 +99,18 @@ I welcome opportunities for international research collaboration and academic ex
 <!-- 在此处添加你 2025–2026 的新动态（复制下面格式，去掉注释符号即可）： -->
 <!-- <span style="color: #888888;">**[月. 年]**</span> 📌 **标题** >> [**查看**](链接) -->
 
-<span style="color: #888888;">**[2026年7月]**</span> 🎤 **学术参与：** *在中国社会学会 2026 年会（西安交通大学）作两场报告：* >> [**单主体 vs. 多主体**]({{ '/zh/talks/2026-07-10-mobilization-entities' | absolute_url }}) >> [**动员式捐赠与自愿捐赠**]({{ '/zh/talks/2026-07-10-mobilized-giving' | absolute_url }})
+<span style="color: #888888;">**[2026年12月]**</span> 🏆 **学术成果：** *作为「启真·善治」团队负责人，在清华大学主办的 AgentSociety Research Challenge on AI Social Scientists 挑战赛中荣获**二等奖**。*
 
-<span style="color: #888888;">**[2026年4月]**</span> 🎤 **学术参与：** *很高兴赴澳大利亚珀斯参加 IRSPM 2026 会议。* >> [**会议详情**]({{ '/zh/talks/2026-04-08-irspm-coproduction' | absolute_url }})
+<span style="color: #888888;">**[2026年10月]**</span> 🎤 **学术参与：** *在新加坡南洋理工大学举办的 2026 年亚洲公共行政学会（AAPA）年会上报告论文 "To Share or to Enclose? National Policy Mixes and the Openness of AI Research in the AGI Transition"。*
+
+<span style="color: #888888;">**[2026年]**</span> 📚 **学术发表：** *论文《纵向与横向问责：中国政府透明度的决定因素》发表于 **Asia Pacific Journal of Public Administration**。* >> [**DOI**](https://doi.org/10.1080/23276665.2026.2735397)
+
+<span style="color: #888888;">**[2026年7月]**</span> 🎤 **学术参与：** *在中国社会学会 2026 年会（西安交通大学）报告公民动员与自愿捐赠研究。* >> [**单主体 vs. 多主体**]({{ '/zh/talks/2026-07-10-mobilization-entities' | absolute_url }}) >> [**动员式捐赠与自愿捐赠**]({{ '/zh/talks/2026-07-10-mobilized-giving' | absolute_url }})
 
 <details markdown="1">
 <summary>显示更多</summary>
+
+<span style="color: #888888;">**[2026年4月]**</span> 🎤 **学术参与：** *很高兴赴澳大利亚珀斯参加 IRSPM 2026 会议。* >> [**会议详情**]({{ '/zh/talks/2026-04-08-irspm-coproduction' | absolute_url }})
 
 <span style="color: #888888;">**[2024年12月]**</span> 📚 **受邀担任审稿人** AI 与公共事务教育类文章。获评 🌟 **“优秀审稿人”** 🌟。>> [**查看详情**](https://www.webofscience.com/wos/author/record/LTM-0273-2024)
 
@@ -144,12 +156,18 @@ I welcome opportunities for international research collaboration and academic ex
 🔥 최신 소식
 ======
 
-<span style="color: #888888;">**[2026년 7월]**</span> 🎤 **학술 활동:** *시안 교통대학교(西安交通大学)에서 열린 중국사회학회 2026 연례학술대회에서 두 편의 발표를 진행했습니다:* >> [**단일 주체 대 다중 주체**]({{ '/talks/2026-07-10-mobilization-entities' | absolute_url }}) >> [**동원된 기부와 자발적 기부**]({{ '/talks/2026-07-10-mobilized-giving' | absolute_url }})
+<span style="color: #888888;">**[2026년 12월]**</span> 🏆 **학술 성과:** *칭화대학교(清华大学) 주최 AgentSociety Research Challenge on AI Social Scientists에서 '치전·선치(启真·善治)' 팀 리더로서 **2등상**을 수상했습니다.*
 
-<span style="color: #888888;">**[2026년 4월]**</span> 🎤 **학술 활동:** *호주 퍼스에서 열린 IRSPM 2026 학술대회에서 발표하게 되어 기쁩니다.* >> [**학술대회 상세**]({{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }})
+<span style="color: #888888;">**[2026년 10월]**</span> 🎤 **학술 활동:** *싱가포르 난양이공대학교(NTU)에서 열린 2026년 아시아공공행정학회(AAPA) 연례학술대회에서 논문 "To Share or to Enclose? National Policy Mixes and the Openness of AI Research in the AGI Transition"을 발표했습니다.*
+
+<span style="color: #888888;">**[2026년]**</span> 📚 **논문 게재:** *논문 "Vertical and Horizontal Accountability: Determinants of Government Transparency in China"이 **Asia Pacific Journal of Public Administration**에 게재되었습니다.* >> [**DOI**](https://doi.org/10.1080/23276665.2026.2735397)
+
+<span style="color: #888888;">**[2026년 7월]**</span> 🎤 **학술 활동:** *시안 교통대학교(西安交通大学)에서 열린 중국사회학회 2026 연례학술대회에서 시민 동원과 자발적 기부 연구를 발표했습니다.* >> [**단일 주체 대 다중 주체**]({{ '/talks/2026-07-10-mobilization-entities' | absolute_url }}) >> [**동원된 기부와 자발적 기부**]({{ '/talks/2026-07-10-mobilized-giving' | absolute_url }})
 
 <details markdown="1">
 <summary>더 보기</summary>
+
+<span style="color: #888888;">**[2026년 4월]**</span> 🎤 **학술 활동:** *호주 퍼스에서 열린 IRSPM 2026 학술대회에서 발표하게 되어 기쁩니다.* >> [**학술대회 상세**]({{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }})
 
 <span style="color: #888888;">**[2024년 12월]**</span> 📚 **초청 심사위원:** *AI 및 공공행정 교육 관련 논문 초청 심사.* 🌟 **“우수 심사위원”** 🌟으로 선정되었습니다. >> [**상세 보기**](https://www.webofscience.com/wos/author/record/LTM-0273-2024)
 
