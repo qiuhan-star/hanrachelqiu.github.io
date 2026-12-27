@@ -7,16 +7,24 @@ author_profile: true
 <div data-lang="en" markdown="1">
 ## Research Projects
 
-### Mutual-Aid Elderly Care Project
-*Research Team Member* · *Zhejiang University* · *Dec. 2025 – Present*
+### AI Agents and Charitable Giving Decisions
+*Research Team Leader (Advisor: Zhongsheng Wu)* · *Zhejiang University* · *Oct. 2026 – Present*
+- Led a research team investigating the capacity and limitations of AI agents in simulating human charitable giving decisions; won the **Second Prize** at the AgentSociety Research Challenge on AI Social Scientists (Tsinghua University) as leader of "Qizhen · Good Governance."
+- Integrated a survey experiment involving 1,200 human participants, human–AI comparisons across 54 experimental conditions, and AI simulations based on 5,083 demographic profiles.
+- Developed multi-agent simulations to examine how social interactions influence charitable giving and organizational trust.
 
-> **This project is currently confidential and has not yet been made public.**
+### Beijing "Youth Accompanying Silver Age" Mutual-Aid Elderly Care Project
+*Research Assistant (PI: Zhongsheng Wu)* · *Zhejiang University* · *Dec. 2025 – Present*
+- Designed, with the PI, a two-stage randomized controlled field experiment across **5 central districts, 20 subdistricts, and 40 communities**, testing how volunteer training and incentives affect sustained participation in mutual-aid elderly care.
+- Developed the intervention protocols: volunteer training, monetary and non-monetary incentives, and social norm messaging.
+- Ran the field implementation with Beijing Rural Commercial Bank and local authorities: recruited 1,000+ volunteers, completed randomized assignment, and collected survey and behavioral data.
 
-### Brand Development Pathways for State Grid Public Welfare Projects
-*Research Team Member (Advisor: Zhongsheng Wu)* · *Zhejiang University, School of Public Affairs* · *2026 – Present*
-- Conducted a multi-case study of 10 representative public-welfare projects selected from 24 initiatives under State Grid Zhejiang Electric Power.
-- Examined the transition from project-based operations to systematic brand development using case analysis, in-depth interviews, and focus groups.
-- Identified challenges (fragmented implementation, limited communication impact, weak sustainability) and proposed brand-oriented transformation pathways.
+### Organizational Transformation of State-Owned Enterprise Volunteering: State Grid Public Welfare Projects
+*Research Assistant (PI: Zhongsheng Wu)* · *Zhejiang University, School of Public Affairs* · *Dec. 2025 – Jul. 2026*
+- Working paper: "Brand Development Pathways for State Grid Public Welfare Projects: A Case Study of State Grid Zhejiang Electric Power."
+- Conducted a multi-case study of 10 representative projects selected from 24 public-welfare initiatives of State Grid Zhejiang Electric Power (electricity assistance, education, biodiversity conservation, poverty alleviation).
+- Employed case analysis, in-depth interviews, and focus groups to examine the transition from project-based operations to systematic brand development in state-owned enterprise public welfare.
+- Identified challenges (fragmented implementation, limited communication impact, weak sustainability) and proposed pathways for the organized, brand-oriented transformation of corporate volunteering projects.
 
 ### Digital Government and Megacity Governance
 *Research Assistant, Digital Governance Lab (Advisor: Wenxuan Yu)* · *NSFC Major Project 24&ZD189* · *Sept. 2022 – Jun. 2025*
@@ -38,16 +46,24 @@ author_profile: true
 <div data-lang="zh" markdown="1">
 ## 研究项目
 
-### 互助养老项目
-*课题研究团队成员* · *浙江大学* · *2025年12月 – 至今*
+### AI 智能体与慈善捐赠决策
+*课题组负责人（导师：吴中盛）* · *浙江大学* · *2026年10月 – 至今*
+- 带领课题组研究 AI 智能体模拟人类慈善捐赠决策的能力与边界；作为「启真·善治」团队负责人获清华大学 AgentSociety Research Challenge on AI Social Scientists **二等奖**。
+- 整合 1,200 人参与的调查实验、54 个实验条件的人机比较，以及基于 5,083 个人口统计画像的 AI 模拟。
+- 开发多智能体模拟，考察社会互动如何影响慈善捐赠与组织信任。
 
-> **该项目目前保密，尚未公开。**
+### 北京「青春伴夕阳」互助养老项目
+*研究助理（PI：吴中盛）* · *浙江大学* · *2025年12月 – 至今*
+- 与 PI 共同设计覆盖 **5 个中心城区、20 个街道、40 个社区**的两阶段随机对照田野实验，检验志愿者培训与激励对互助养老持续参与的影响。
+- 制定干预方案：志愿者培训、货币与非货币激励、社会规范信息干预。
+- 与北京农商银行及属地政府共同推进田野实施：招募 1,000 余名志愿者，完成随机分组，并收集问卷与行为数据。
 
-### 国网公益项目品牌化发展路径研究
-*课题研究团队成员（PI：吴中盛）* · *浙江大学公共管理学院* · *2026 – 至今*
-- 从国网浙江电力的 24 项公益行动中筛选出 10 个代表性项目，开展多案例研究。
-- 运用案例分析、深度访谈与焦点小组，探讨项目化运作向系统化品牌建设的转型。
-- 识别实施碎片化、传播效能有限、可持续性薄弱等挑战，提出品牌化转型发展路径。
+### 国有企业志愿服务的组织化转型：国网公益项目
+*研究助理（PI：吴中盛）* · *浙江大学公共管理学院* · *2025年12月 – 2026年7月*
+- 工作论文：*Brand Development Pathways for State Grid Public Welfare Projects: A Case Study of State Grid Zhejiang Electric Power*。
+- 从国网浙江电力的 24 项公益行动（电力帮扶、教育、生物多样性保护、扶贫助困）中筛选 10 个代表性项目开展多案例研究。
+- 综合案例分析、深度访谈与焦点小组，考察国有企业公益从项目化运作向系统化品牌建设的组织化转型。
+- 识别实施碎片化、传播效能有限、可持续性薄弱等挑战，提出企业志愿服务项目品牌化、组织化的转型路径。
 
 ### 数字政府与大都市治理
 *数字治理实验室研究助理（导师：于文轩）* · *国家社科基金重大项目 24&ZD189* · *2022年9月 – 2025年6月*
@@ -68,16 +84,24 @@ author_profile: true
 <div data-lang="ko" markdown="1">
 ## 연구 프로젝트
 
-### 상호 돌봄 노인 복지 프로젝트
-*연구팀 팀원* · *저장대학교* · *2025년 12월 – 현재*
+### AI 에이전트와 자선 기부 의사결정
+*연구팀 리더 (지도교수: 우중성)* · *저장대학교* · *2026년 10월 – 현재*
+- AI 에이전트가 인간의 자선 기부 의사결정을 모사하는 능력과 한계를 연구하는 팀을 이끌었으며, 칭화대학교 AgentSociety Research Challenge on AI Social Scientists에서 '치전·선치(启真·善治)' 팀 리더로서 **2등상**을 수상했습니다.
+- 1,200명 참여 설문 실험, 54개 실험 조건의 인간–AI 비교, 5,083개 인구 통계 프로파일 기반 AI 시뮬레이션을 통합했습니다.
+- 다중 에이전트 시뮬레이션을 개발하여 사회적 상호작용이 자선 기부와 조직 신뢰에 미치는 영향을 분석했습니다.
 
-> **이 프로젝트는 현재 기밀 유지 중이며 공개되지 않았습니다.**
+### 베이징 「청춘반석양(青春伴夕阳)」 상호 돌봄 프로젝트
+*연구보조원 (PI: 우중성)* · *저장대학교* · *2025년 12월 – 현재*
+- PI와 함께 **5개 중심 구, 20개 가도, 40개 커뮤니티**를 대상으로 한 2단계 무작위 대조 현장 실험을 설계하고, 자원봉사 교육과 인센티브가 상호 돌봄의 지속 참여에 미치는 영향을 검증했습니다.
+- 개입 프로토콜(자원봉사 교육, 금전·비금전 인센티브, 사회규범 메시지)을 개발했습니다.
+- 베이징 농상은행 및 현지 정부와 함께 현장 실행을 수행하여 자원봉사자 1,000명 이상을 모집하고, 무작위 배정과 설문·행동 데이터 수집을 완료했습니다.
 
-### State Grid 공익 프로젝트의 브랜드화 발전 경로 연구
-*연구팀 팀원 (지도교수: 우중성)* · *저장대학교 공공관리대학* · *2026 – 현재*
-- State Grid 저장성 전력 산하 24개 공익 사업 중 10개 대표 프로젝트를 선정하여 다중 사례 연구를 수행했습니다.
-- 사례 분석, 심층 인터뷰, 포커스 그룹을 통해 프로젝트 단위 운영에서 체계적 브랜드 개발로의 전환을 검토했습니다.
-- 실행 파편화, 낮은 소통 효과, 취약한 지속가능성 등의 과제를 파악하고 브랜드 중심의 전환 경로를 제안했습니다.
+### 국유기업 자원봉사의 조직화 전환: State Grid 공익 프로젝트
+*연구보조원 (PI: 우중성)* · *저장대학교 공공관리대학* · *2025년 12월 – 2026년 7월*
+- 워킹페이퍼: *Brand Development Pathways for State Grid Public Welfare Projects: A Case Study of State Grid Zhejiang Electric Power*.
+- State Grid 저장성 전력의 24개 공익 사업(전력 지원, 교육, 생물다양성 보전, 빈곤 구제) 중 10개 대표 프로젝트를 선정해 다중 사례 연구를 수행했습니다.
+- 사례 분석, 심층 인터뷰, 포커스 그룹을 통해 국유기업 공익의 프로젝트 단위 운영에서 체계적 브랜드 개발로의 조직화 전환을 검토했습니다.
+- 실행 파편화, 낮은 소통 효과, 취약한 지속가능성 등의 과제를 파악하고 기업 자원봉사 프로젝트의 브랜드 중심 조직화 전환 경로를 제안했습니다.
 
 ### 디지털 정부와 대도시 거버넌스
 *연구보조원, 디지털 거버넌스 연구실 (지도교수: 위원쉬안)* · *국가자연과학기금 중대프로젝트 24&ZD189* · *2022년 9월 – 2025년 6월*
