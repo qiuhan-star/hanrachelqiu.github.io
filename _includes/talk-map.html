@@ -353,7 +353,8 @@ var venueCoords = {
   "Chinese University of Hong Kong": [22.4197, 114.2070],
   "National Taiwan University": [25.0173, 121.5347],
   "Edith Cowan University": [-31.7455, 115.7760],
-  "Xi'an Jiaotong University": [34.3416, 108.9398]
+  "Xi'an Jiaotong University": [34.3416, 108.9398],
+  "Nanyang Technological University": [1.3483, 103.6831]
 };
 var shortNames = {
   "The Hong Kong University of Science and Technology (HKUST)": { zh:"港科大", en:"HKUST" },
@@ -363,7 +364,8 @@ var shortNames = {
   "Chinese University of Hong Kong": { zh:"港中文", en:"CUHK" },
   "National Taiwan University": { zh:"台大", en:"NTU" },
   "Edith Cowan University": { zh:"埃迪斯科文", en:"ECU" },
-  "Xi'an Jiaotong University": { zh:"西安交大", en:"XJTU" }
+  "Xi'an Jiaotong University": { zh:"西安交大", en:"XJTU" },
+  "Nanyang Technological University": { zh:"南洋理工", en:"NTU" }
 };
 /* venue -> ISO country/region code. Only Edith Cowan University (Australia) is
    outside China; Hong Kong / Macau / Taiwan are all tagged CN. */
@@ -394,7 +396,8 @@ var venueFullName = {
   "Chinese University of Hong Kong": "The Chinese University of Hong Kong",
   "National Taiwan University": "National Taiwan University",
   "Edith Cowan University": "Edith Cowan University",
-  "Xi'an Jiaotong University": "Xi'an Jiaotong University"
+  "Xi'an Jiaotong University": "Xi'an Jiaotong University",
+  "Nanyang Technological University": "Nanyang Technological University"
 };
 function fullVenue(t){
   if(isZh) return t.venue_zh || t.venue;
@@ -416,7 +419,8 @@ var venueAlias = {
   "香港科技大学（HKUST）": "The Hong Kong University of Science and Technology (HKUST)",
   "厦门大学公共事务学院/公共政策研究院，成智楼108": "Chengzhi Building 108, School of Public Affairs/Institute of Public Policy, Xiamen University",
   "埃迪斯科文大学": "Edith Cowan University",
-  "清华大学": "Tsinghua University"
+  "清华大学": "Tsinghua University",
+  "南洋理工大学": "Nanyang Technological University"
 };
 function canonVenue(v){ return venueAlias[v] || v; }
 function shortOf(venue){ var s = shortNames[canonVenue(venue)]; if(s){ return isZh ? s.zh : s.en; } var p = venue.split('('); return p[0].trim(); }
@@ -519,9 +523,10 @@ function talkmapEmptyState(){
 /* country / city / talk-kind display maps for the Country->City wall */
 var COUNTRY = {
   China:{ flag:'🇨🇳', en:'China', zh:'中国（含港澳台）' },
-  Australia:{ flag:'🇦🇺', en:'Australia', zh:'澳大利亚' }
+  Australia:{ flag:'🇦🇺', en:'Australia', zh:'澳大利亚' },
+  Singapore:{ flag:'🇸🇬', en:'Singapore', zh:'新加坡' }
 };
-var CITY_ZH = { 'Hong Kong':'香港', 'Shenyang':'沈阳', 'Xiamen':'厦门', 'Beijing':'北京', 'Taipei':'台北', 'Perth':'珀斯', 'Xi\'an':'西安' };
+var CITY_ZH = { 'Hong Kong':'香港', 'Shenyang':'沈阳', 'Xiamen':'厦门', 'Beijing':'北京', 'Taipei':'台北', 'Perth':'珀斯', 'Xi\'an':'西安', 'Singapore':'新加坡' };
 var KIND_MAP = {
   conference:{ l:'Conference', zh:'会议报告', c:'conf' },
   workshop:{ l:'Workshop', zh:'工作坊', c:'work' },
@@ -660,8 +665,10 @@ function renderUpcoming(){
     var titleHtml = escapeHtml(dispTitle(t));
     if(t.permalink){ titleHtml = '<a href="' + escapeHtml(t.permalink) + '">' + titleHtml + '</a>'; }
     var status = '<span class="upcoming-status">' + escapeHtml(isZh ? '已接收待报告' : 'Accepted for presentation') + '</span>';
+    var typeLine = (isZh ? (t.type_zh || t.conf) : t.conf) || '';
     h += '<div class="upcoming-card"><div class="t">' + titleHtml + '</div>'
       + '<div class="m">' + status + '<span>' + escapeHtml(t.date) + '</span></div>'
+      + (typeLine ? '<div class="m">' + escapeHtml(typeLine) + '</div>' : '')
       + '<div class="venue">' + escapeHtml(fullVenue(t)) + (dispLoc(t) ? ', ' + escapeHtml(dispLoc(t)) : '') + '</div>'
       + resRow(t)
       + '</div>';
