@@ -263,7 +263,7 @@
 <div id="talkMapWrap">
   {% assign talk_items = site.talks | where_exp: "t", "t.lang != 'zh-CN'" %}
   {% assign _yrs = talk_items | map: 'date' | sort %}
-  <p class="talkmap-summary"><strong id="tmPastCount">{{ talk_items.size }}</strong> Talks &amp; Presentations ({{ _yrs.first | date: '%Y' }}–{{ _yrs.last | date: '%Y' }})</p>
+  <p class="talkmap-summary"><strong id="tmPastCount">{{ talk_items.size }}</strong> <span data-lang="en">Talks &amp; Presentations</span><span data-lang="zh">场报告</span> (<span id="tmYearRange">{{ _yrs.first | date: '%Y' }}–{{ _yrs.last | date: '%Y' }}</span>)<span id="tmUpcomingNote"></span></p>
 
   <div class="tm-bar">
     <div class="talkmap-seg" id="talkMapSeg">
@@ -677,10 +677,23 @@ function renderUpcoming(){
   wrap.style.display = '';
 }
 
-/* summary line: count only past talks */
+/* summary line: count only past (completed) talks; upcoming listed separately */
 function renderSummary(){
   var pc = document.getElementById('tmPastCount');
-  if(pc && pastTalks.length){ pc.textContent = pastTalks.length; }
+  if(pc){ pc.textContent = pastTalks.length; }
+  var yr = document.getElementById('tmYearRange');
+  if(yr && pastTalks.length){
+    var ys = pastTalks.map(function(t){ return t.date.slice(0,4); }).sort();
+    yr.textContent = ys[0] + '–' + ys[ys.length-1];
+  }
+  var un = document.getElementById('tmUpcomingNote');
+  if(un){
+    un.innerHTML = upcomingTalks.length
+      ? ' · ' + (isZh
+          ? '另有 <strong>' + upcomingTalks.length + '</strong> 场已接收待报告'
+          : '+ <strong>' + upcomingTalks.length + '</strong> accepted (upcoming)')
+      : '';
+  }
 }
 
 function renderAll(){ renderWall(); renderJourney(); renderUpcoming(); renderSummary(); }
