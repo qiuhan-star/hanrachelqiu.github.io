@@ -10,10 +10,6 @@ redirect_from:
 
 {% include base_path %}
 
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Collapsible List Example</title>
 <style>
   .collapsible {
     background-color: #777;
@@ -38,8 +34,6 @@ redirect_from:
     background-color: #f1f1f1;
   }
 </style>
-</head>
-<body>
 
 <p style="margin: 0 0 1.5em 0;">
   <a id="pdf-cv-link" href="{{ '/files/CV_HanQiu.pdf' | absolute_url }}" target="_blank" rel="noopener" style="display:inline-block;background:#777;color:#fff;padding:8px 14px;border-radius:4px;text-decoration:none;cursor:pointer;font-size:15px;"><span data-lang="en">📄 Download CV (PDF)</span><span data-lang="zh">📄 下载简历 (PDF)</span><span data-lang="ko">📄 이력서 다운로드 (PDF)</span></a>
@@ -360,6 +354,3 @@ for (i = 0; i < coll.length; i++) {
   if(link){ link.addEventListener("click", function(){ fetch(BASE + "/hit/" + NS + "/" + KEY).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){ if(d && typeof d.value !== "undefined"){ render(d.value); } }).catch(function(){}); }); }
 })();
 </script>
-
-</body>
-</html>
