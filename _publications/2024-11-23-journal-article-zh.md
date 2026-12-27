@@ -27,3 +27,6 @@ citation: 'Yang, Jiaxi, Han Qiu*, and Wenxuan Yu. 2025. Surging Currents: A Syst
     </div>
   </div>
 </div>
+
+<h3>研究贡献：</h3>
+<p style="text-align: justify;">本文从 224 篇筛选文献中提炼 38 篇关键研究，构建了利益相关者层级框架与四种互动模式，是生成式人工智能时代高等教育利益相关者研究的首批系统综述之一。</p>

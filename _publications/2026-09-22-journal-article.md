@@ -26,3 +26,6 @@ citation: 'Qiu, Han, and Jekyung Lee*. 2026. Vertical and Horizontal Accountabil
     </div>
   </div>
 </div>
+
+<h3>RESEARCH CONTRIBUTION:</h3>
+<p style="text-align: justify;">Providing panel-based evidence from 2017–2021 on Chinese subnational governments, the paper refines principal-agent theory by showing that transparency under hierarchical governance responds primarily to vertical political–fiscal incentives rather than horizontal social pressures.</p>

@@ -27,3 +27,6 @@ citation: 'Qiu, Han, and Jekyung Lee*. 2026. Vertical and Horizontal Accountabil
     </div>
   </div>
 </div>
+
+<h3>研究贡献：</h3>
+<p style="text-align: justify;">基于 2017—2021 年中国地方政府面板数据，本文拓展了委托—代理理论在层级制治理情境下的应用，揭示透明度主要响应纵向的政治—财政激励而非横向社会压力。</p>

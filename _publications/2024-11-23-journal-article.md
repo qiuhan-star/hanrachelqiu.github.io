@@ -4,7 +4,7 @@ collection: publications
 category: journal articles
 permalink: /publication/2024-11-23-journal-article
 lang_alt: /zh/publication/2024-11-23-journal-article
-excerpt: 'How artificial intelligence is reshaping the role and potential in the field of education? This paper highlights key roles for educators, students, admins, tech firms, and governments.'
+excerpt: 'How artificial intelligence is reshaping the role and potential in the field of education? This paper highlights key roles for educators, students, administrators, tech firms, and governments.'
 date: 2025-01-01
 venue: 'Journal of Asian Public Policy'
 author: 'Yang, Jiaxi, Han Qiu*, & Wenxuan Yu'
@@ -26,3 +26,6 @@ citation: 'Yang, Jiaxi, Han Qiu*, and Wenxuan Yu. 2025. Surging Currents: A Syst
     </div>
   </div>
 </div>
+
+<h3>RESEARCH CONTRIBUTION:</h3>
+<p style="text-align: justify;">Distilling 38 key articles from 224 screened studies into a hierarchical stakeholder framework with four interaction patterns, this review provides one of the first systematic baselines for studying stakeholder engagement in AI-era higher education.</p>
