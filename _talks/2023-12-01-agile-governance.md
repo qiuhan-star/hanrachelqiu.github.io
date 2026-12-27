@@ -4,6 +4,8 @@ title_zh: "拥抱敏捷治理：培育创新并应对生成式人工智能在高
 collection: talks
 type: "Presenter at Journal of Asian Public Policy Special Issue Authors' Workshop"
 kind: workshop
+scope: "international"
+role: "presenter"
 permalink: /talks/2023-12-01-agile-governance
 lang_alt: /zh/talks/2023-12-01-agile-governance
 venue: "The Hong Kong University of Science and Technology (HKUST)"

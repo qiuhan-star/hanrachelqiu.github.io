@@ -209,6 +209,26 @@
   :root[data-theme="dark"] .talkmap-jcard .pill.sem,  :root[data-theme="dark"] .talkmap-text .pill.sem  { background:#2e1f47; color:#d8b4fe; }
   :root[data-theme="dark"] .talkmap-jcard .pill.inv,  :root[data-theme="dark"] .talkmap-text .pill.inv  { background:#1e1b4b; color:#a5b4fc; }
   :root[data-theme="dark"] .award-pill { background:#3a2f12; color:#fcd9a5; border-color:#5a4a1f; }
+  /* scope (International / Domestic) + role (Co-author presented / Accepted) pills */
+  .pill.scope-i, .talkmap-jcard .pill.scope-i, .talkmap-text .pill.scope-i { background:#eff6ff; color:#1d4ed8; border-color:#dbeafe; }
+  .pill.scope-d, .talkmap-jcard .pill.scope-d, .talkmap-text .pill.scope-d { background:#f8fafc; color:#475569; border-color:#e2e8f0; }
+  .pill.role-acc, .talkmap-jcard .pill.role-acc, .talkmap-text .pill.role-acc { background:#fffbeb; color:#92400e; border-color:#fde68a; }
+  .pill.role-co, .talkmap-jcard .pill.role-co, .talkmap-text .pill.role-co { background:#f1f5f9; color:#475569; border-color:#e2e8f0; }
+  :root[data-theme="dark"] .pill.scope-i, :root[data-theme="dark"] .talkmap-jcard .pill.scope-i, :root[data-theme="dark"] .talkmap-text .pill.scope-i { background:#172554; color:#93c5fd; border-color:#1e3a8a; }
+  :root[data-theme="dark"] .pill.scope-d, :root[data-theme="dark"] .talkmap-jcard .pill.scope-d, :root[data-theme="dark"] .talkmap-text .pill.scope-d { background:#1e293b; color:#94a3b8; border-color:#334155; }
+  :root[data-theme="dark"] .pill.role-acc, :root[data-theme="dark"] .talkmap-jcard .pill.role-acc, :root[data-theme="dark"] .talkmap-text .pill.role-acc { background:#3a2f12; color:#fcd9a5; border-color:#5a4a1f; }
+  :root[data-theme="dark"] .pill.role-co, :root[data-theme="dark"] .talkmap-jcard .pill.role-co, :root[data-theme="dark"] .talkmap-text .pill.role-co { background:#1e293b; color:#94a3b8; border-color:#334155; }
+  /* upcoming presentations strip */
+  #upcomingWrap { margin:0 0 18px; }
+  .upcoming-card { background:var(--bg-surface); border:1px solid var(--border-subtle); border-left:4px solid var(--accent); border-radius:10px; padding:11px 15px; margin-bottom:9px; }
+  .upcoming-card .t { font-weight:600; font-size:.97rem; line-height:1.45; }
+  .upcoming-card .t a { color:var(--text-primary); text-decoration:none; }
+  .upcoming-card .t a:hover { color:var(--accent); text-decoration:underline; }
+  .upcoming-card .m { color:var(--text-secondary); font-size:.83rem; margin-top:3px; display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+  .upcoming-card .venue { color:var(--accent); font-weight:600; font-size:.82rem; margin-top:4px; }
+  :root[data-theme="dark"] .upcoming-card { background:var(--bg-surface); }
+  .upcoming-status { display:inline-block; font-size:.72rem; font-weight:600; padding:2px 9px; border-radius:6px; background:#fffbeb; color:#92400e; border:1px solid #fde68a; }
+  :root[data-theme="dark"] .upcoming-status { background:#3a2f12; color:#fcd9a5; border-color:#5a4a1f; }
   :root[data-theme="dark"] .talkmap-res { background:#1e293b; color:#e2e8f0; border-color:#334155; }
   :root[data-theme="dark"] .talkmap-res:hover { background:#334155; color:#fff; border-color:#475569; }
   :root[data-theme="dark"] .talkmap-res.btn-primary { background:#e2e8f0; color:#0f172a; border-color:#e2e8f0; }
@@ -243,7 +263,7 @@
 <div id="talkMapWrap">
   {% assign talk_items = site.talks | where_exp: "t", "t.lang != 'zh-CN'" %}
   {% assign _yrs = talk_items | map: 'date' | sort %}
-  <p class="talkmap-summary"><strong>{{ talk_items.size }}</strong> Talks &amp; Presentations ({{ _yrs.first | date: '%Y' }}–{{ _yrs.last | date: '%Y' }})</p>
+  <p class="talkmap-summary"><strong id="tmPastCount">{{ talk_items.size }}</strong> Talks &amp; Presentations ({{ _yrs.first | date: '%Y' }}–{{ _yrs.last | date: '%Y' }})</p>
 
   <div class="tm-bar">
     <div class="talkmap-seg" id="talkMapSeg">
@@ -271,6 +291,11 @@
 
   <div class="talkmap-dynfilter" id="talkMapDyn"></div>
 
+  <div id="upcomingWrap" style="display:none">
+    <div class="talkmap-yh"><span data-lang="en">🔜 Upcoming Presentations</span><span data-lang="zh">🔜 即将进行的报告</span></div>
+    <div id="upcomingList"></div>
+  </div>
+
   <div class="talkmap-panel" id="panel-wall"></div>
   <div class="talkmap-panel" id="panel-journey"></div>
 </div>
@@ -294,6 +319,8 @@ var talksData = [
     "award": {{ t.award | jsonify }},
     "award_zh": {{ zh_sib.award | jsonify }},
     "kind": {{ t.kind | jsonify }},
+    "scope": {{ t.scope | jsonify }},
+    "role": {{ t.role | jsonify }},
     "hide_on_map": {{ t.hide_on_map | jsonify }},
     "important": {{ t.important | jsonify }},
     "permalink": {{ t.permalink | prepend: site.url | jsonify }},
@@ -307,8 +334,13 @@ var talksData = [
   }{% unless forloop.last %},{% endunless %}
 {% endfor %}
 ];
-/* geo views (map / wall / journey / map+wall / list+loc) exclude text-only entries */
-var geoTalks = talksData.filter(function(t){ return !t.hide_on_map; });
+/* geo views (map / wall / journey / map+wall / list+loc) exclude text-only entries.
+   Upcoming talks (future dates, e.g. accepted-but-not-yet-presented) are shown in
+   their own section and kept out of the past-talks views and stats. */
+var TODAY = (function(){ var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); })();
+var upcomingTalks = talksData.filter(function(t){ return t.date > TODAY; }).sort(function(a, b){ return a.date < b.date ? -1 : 1; });
+var pastTalks = talksData.filter(function(t){ return t.date <= TODAY; });
+var geoTalks = talksData.filter(function(t){ return !t.hide_on_map && t.date <= TODAY; });
 
 var isZh = (document.documentElement.getAttribute('data-lang') || 'en') === 'zh';
 
@@ -427,6 +459,18 @@ geoTalks.forEach(function(t){ byCityGlobal[t.city.split(',')[0].trim()] = 1; });
 
 /* ===== filter / search state ===== */
 var state = { facet:'all', facetValue:null, query:'', sort:'desc', expandAll:false };
+/* scope (International / Domestic) and role (Presenter / Co-author presented / Accepted) labels */
+var SCOPE_LABEL = { international:{ en:'International', zh:'国际' }, domestic:{ en:'Domestic', zh:'国内' } };
+var ROLE_LABEL = { coauthor:{ en:'Presented by Co-author', zh:'合作者报告' }, accepted:{ en:'Accepted · Not Presented', zh:'已接收 · 未到场' } };
+function scopePill(t){
+  var s = SCOPE_LABEL[t.scope || 'domestic'] || SCOPE_LABEL.domestic;
+  return '<span class="pill ' + (t.scope === 'international' ? 'scope-i' : 'scope-d') + '">' + escapeHtml(isZh ? s.zh : s.en) + '</span>';
+}
+function rolePill(t){
+  var r = ROLE_LABEL[t.role || 'presenter'];
+  if(!r) return '';
+  return '<span class="pill role-' + (t.role === 'accepted' ? 'acc' : 'co') + '">' + escapeHtml(isZh ? r.zh : r.en) + '</span>';
+}
 function kindLabel(k){
   var m = isZh
     ? { conference:'会议报告', workshop:'工作坊', seminar:'研讨会', invited:'特邀报告' }
@@ -438,6 +482,7 @@ function matches(t){
     if(state.facet==='year' && t.date.slice(0,4)!==state.facetValue) return false;
     if(state.facet==='location' && t.city!==state.facetValue) return false;
     if(state.facet==='type' && t.kind!==state.facetValue) return false;
+    if(state.facet==='scope' && (t.scope||'domestic')!==state.facetValue) return false;
   }
   if(state.query){
     var q=state.query.toLowerCase();
@@ -498,7 +543,7 @@ function renderWall(){
     byCountry[countryEn][cityEn].push(t);
   });
   var html = '<div class="talkmap-stat">'
-    + '<div class="box"><div class="n">' + talksData.length + '</div><div class="l">' + (isZh ? '场受邀演讲' : 'talks') + '</div></div>'
+    + '<div class="box"><div class="n">' + pastTalks.length + '</div><div class="l">' + (isZh ? '场报告' : 'talks') + '</div></div>'
     + '<div class="box"><div class="n">' + Object.keys(byCityGlobal).length + '</div><div class="l">' + (isZh ? '座城市' : 'cities') + '</div></div>'
     + '<div class="box"><div class="n">' + Object.keys(byVenue).length + '</div><div class="l">' + (isZh ? '所机构' : 'institutions') + '</div></div>'
     + '</div>';
@@ -536,6 +581,7 @@ function renderWall(){
           + '<div class="tt-meta"><span class="venue">' + escapeHtml(shortOf(t.venue)) + '</span>'
           + '<span class="dot">·</span><span>' + escapeHtml(t.date) + '</span>'
           + '<span class="pill ' + k.c + '">' + (isZh ? k.zh : k.l) + '</span>'
+          + scopePill(t) + rolePill(t)
           + (t.award ? '<span class="award-chip">🏆</span>' : '')
           + '</div>'
           + '<div class="tm-actions' + (hasOfficial ? '' : ' single') + '">' + actions + '</div>'
@@ -574,7 +620,7 @@ function renderJourney(){
     var langTag = (t.lang === 'zh') ? (isZh ? '中文' : 'Chinese') : '';
     var meta = metaConf(t);
     var awardTag = t.award ? '<div class="tm-award">🏆 ' + escapeHtml(isZh ? (t.award_zh || t.award) : t.award) + '</div>' : '';
-    var typeBadge = '<div class="badge-cluster">' + kindPill(t) + '</div>';
+    var typeBadge = '<div class="badge-cluster">' + kindPill(t) + scopePill(t) + rolePill(t) + '</div>';
     var cityParts = (dispLoc(t) || '').split(',');
     var cityName = cityParts[0].trim();
     var countryName = cityParts.length > 1 ? cityParts.slice(1).join(',').trim() : '';
@@ -605,7 +651,32 @@ function renderJourney(){
 
 /* ---- text / List panel removed: UI exposes only Timeline + By City ---- */
 
-function renderAll(){ renderWall(); renderJourney(); }
+/* ---- upcoming presentations: future-dated talks (e.g. accepted, not yet presented) ---- */
+function renderUpcoming(){
+  var wrap = document.getElementById('upcomingWrap');
+  if(!upcomingTalks.length){ wrap.style.display = 'none'; return; }
+  var h = '';
+  upcomingTalks.forEach(function(t){
+    var titleHtml = escapeHtml(dispTitle(t));
+    if(t.permalink){ titleHtml = '<a href="' + escapeHtml(t.permalink) + '">' + titleHtml + '</a>'; }
+    var status = '<span class="upcoming-status">' + escapeHtml(isZh ? '已接收待报告' : 'Accepted for presentation') + '</span>';
+    h += '<div class="upcoming-card"><div class="t">' + titleHtml + '</div>'
+      + '<div class="m">' + status + '<span>' + escapeHtml(t.date) + '</span></div>'
+      + '<div class="venue">' + escapeHtml(fullVenue(t)) + (dispLoc(t) ? ', ' + escapeHtml(dispLoc(t)) : '') + '</div>'
+      + resRow(t)
+      + '</div>';
+  });
+  document.getElementById('upcomingList').innerHTML = h;
+  wrap.style.display = '';
+}
+
+/* summary line: count only past talks */
+function renderSummary(){
+  var pc = document.getElementById('tmPastCount');
+  if(pc && pastTalks.length){ pc.textContent = pastTalks.length; }
+}
+
+function renderAll(){ renderWall(); renderJourney(); renderUpcoming(); renderSummary(); }
 function setAccOpen(acc, open){
   acc.classList.toggle('open', open);
   var chev = acc.querySelector('.talkmap-chev');
@@ -658,6 +729,7 @@ function renderDyn(){
   var lab;
   if(state.facet==='year') lab = state.facetValue;
   else if(state.facet==='location') lab = state.facetValue.split(',')[0].trim();
+  else if(state.facet==='scope'){ var s=SCOPE_LABEL[state.facetValue]||{en:state.facetValue,zh:state.facetValue}; lab = isZh?s.zh:s.en; }
   else lab = kindLabel(state.facetValue);
   box.innerHTML = '<button data-v="__all" class="active">'+escapeHtml(lab)+' <span class="x">✕</span></button>';
   box.querySelector('button').onclick = function(){ state.facet='all'; state.facetValue=null; buildFilterMenu(); renderDyn(); renderAll(); };
@@ -691,11 +763,12 @@ var tmExportWrap = document.getElementById('tmExportWrap');
 function tmCloseAllDrops(){ document.querySelectorAll('.tm-drop.open').forEach(function(d){ d.classList.remove('open'); }); }
 function tmToggleDrop(wrap, e){ e.stopPropagation(); var wasOpen = wrap.classList.contains('open'); tmCloseAllDrops(); if(!wasOpen) wrap.classList.add('open'); }
 function buildFilterMenu(){
-  var years=[], locs=[], types=[];
-  talksData.forEach(function(t){
+  var years=[], locs=[], types=[], scopes=[];
+  pastTalks.forEach(function(t){
     var y=t.date.slice(0,4); if(years.indexOf(y)<0) years.push(y);
     var full=t.city||''; if(full && locs.indexOf(full)<0) locs.push(full);
     var k=t.kind||'conference'; if(types.indexOf(k)<0) types.push(k);
+    var s=t.scope||'domestic'; if(scopes.indexOf(s)<0) scopes.push(s);
   });
   years.sort(); locs.sort(); types.sort();
   function grp(title, facet, vals, fmt){
@@ -711,6 +784,7 @@ function buildFilterMenu(){
   html+=grp(isZh?'年份':'Year','year',years,function(v){return v;});
   html+=grp(isZh?'地点':'Location','location',locs,function(v){return v.split(',')[0].trim();});
   html+=grp(isZh?'类型':'Type','type',types,kindLabel);
+  html+=grp(isZh?'范围':'Scope','scope',scopes,function(v){ var s=SCOPE_LABEL[v]||{en:v,zh:v}; return isZh?s.zh:s.en; });
   tmFilterMenu.innerHTML=html;
 }
 function applyFilter(facet, value){

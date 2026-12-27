@@ -10,5 +10,7 @@ date: 2024-06-11
 location: "Taipei, China"
 conf_url: https://dgsociety.org/dgo-2024/
 kind: conference
+scope: "international"
+role: "accepted"
 ---
 *Accepted to the proceedings; invitation accepted but unable to attend due to travel restrictions.*

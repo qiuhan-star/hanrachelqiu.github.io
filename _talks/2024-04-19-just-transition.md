@@ -4,6 +4,8 @@ title_zh: "迈向公正转型未来：对中国30个地方政府（2010–2020�
 collection: talks
 type: "Presenter at the International Conference on Comparative Public Policy" #演讲类型
 kind: conference
+scope: "international"
+role: "presenter"
 permalink: /talks/2024-04-19-just-transition
 lang_alt: /zh/talks/2024-04-19-just-transition
 venue: "Tsinghua University" #演讲地点

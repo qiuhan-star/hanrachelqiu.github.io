@@ -4,6 +4,8 @@ title_zh: "迈向公正转型的路径：来自中国30个地方政府的证据"
 collection: talks
 type: "Presenter at the 20th Cross-Strait and Hong Kong-Macao Public Administration Academic Seminar"
 kind: conference
+scope: "domestic"
+role: "presenter"
 permalink: /talks/2024-05-09-just-transition
 lang_alt: /zh/talks/2024-05-09-just-transition
 venue: "Chinese University of Hong Kong"

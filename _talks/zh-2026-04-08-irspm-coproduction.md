@@ -3,6 +3,8 @@ title: "情景、阶段还是主体？何种举措能成功（或失败）地激
 collection: talks
 type: "在 IRSPM 2026 年会议上做报告"
 kind: conference
+scope: "international"
+role: "presenter"
 permalink: /zh/talks/2026-04-08-irspm-coproduction
 lang: zh-CN
 lang_alt: /talks/2026-04-08-irspm-coproduction

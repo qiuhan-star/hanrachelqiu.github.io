@@ -10,6 +10,8 @@ date: 2024-06-11
 location: "中国台北"
 conf_url: https://dgsociety.org/dgo-2024/
 kind: conference
+scope: "international"
+role: "accepted"
 hide_on_map: true
 ---
 *论文被会议论文集收录；受邀但因出行限制未能现场出席。*

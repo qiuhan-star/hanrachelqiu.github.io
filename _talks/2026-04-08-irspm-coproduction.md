@@ -4,6 +4,8 @@ title_zh: "情景、阶段还是主体？何种举措能成功（或失败）地
 collection: talks
 type: "Presenter at the IRSPM 2026 Conference"
 kind: conference
+scope: "international"
+role: "presenter"
 permalink: /talks/2026-04-08-irspm-coproduction
 lang_alt: /zh/talks/2026-04-08-irspm-coproduction
 venue: "Edith Cowan University"
