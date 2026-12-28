@@ -40,7 +40,7 @@ I welcome opportunities for international research collaboration and academic ex
 <!-- 在此处添加你 2025–2026 的新动态（复制下面格式，去掉注释符号即可）： -->
 <!-- <span style="color: #888888;">**[MON. YEAR]**</span> 📌 **标题** >> [**View**](链接) -->
 
-<span style="color: #888888;">**[DEC. 2026]**</span> 🏆 **Academic Achievement:** *Received the **Second Prize** in the AgentSociety Research Challenge on AI Social Scientists, hosted by Tsinghua University, as the team leader of **Qizhen · Good Governance (启真·善治)**.*
+<span style="color: #888888;">**[DEC. 2026]**</span> 🏆 **Academic Achievement:** *Received the **Second Prize** in the AgentSociety Research Challenge on AI Social Scientists, hosted by Tsinghua University.*
 
 <span style="color: #888888;">**[OCT. 2026]**</span> 🎤 **Academic Engagement:** *Presented the paper "To Share or to Enclose? National Policy Mixes and the Openness of AI Research in the AGI Transition" at the 2026 Annual Conference of the Asian Association for Public Administration (AAPA), Nanyang Technological University, Singapore.*
 
@@ -99,7 +99,7 @@ I welcome opportunities for international research collaboration and academic ex
 <!-- 在此处添加你 2025–2026 的新动态（复制下面格式，去掉注释符号即可）： -->
 <!-- <span style="color: #888888;">**[月. 年]**</span> 📌 **标题** >> [**查看**](链接) -->
 
-<span style="color: #888888;">**[2026年12月]**</span> 🏆 **学术成果：** *作为「启真·善治」团队负责人，在清华大学主办的 AgentSociety Research Challenge on AI Social Scientists 挑战赛中荣获**二等奖**。*
+<span style="color: #888888;">**[2026年12月]**</span> 🏆 **学术成果：** *在清华大学主办的 AgentSociety Research Challenge on AI Social Scientists 挑战赛中荣获**二等奖**。*
 
 <span style="color: #888888;">**[2026年10月]**</span> 🎤 **学术参与：** *在新加坡南洋理工大学举办的 2026 年亚洲公共行政学会（AAPA）年会上报告论文 "To Share or to Enclose? National Policy Mixes and the Openness of AI Research in the AGI Transition"。*
 
@@ -156,7 +156,7 @@ I welcome opportunities for international research collaboration and academic ex
 🔥 최신 소식
 ======
 
-<span style="color: #888888;">**[2026년 12월]**</span> 🏆 **학술 성과:** *칭화대학교(清华大学) 주최 AgentSociety Research Challenge on AI Social Scientists에서 '치전·선치(启真·善治)' 팀 리더로서 **2등상**을 수상했습니다.*
+<span style="color: #888888;">**[2026년 12월]**</span> 🏆 **학술 성과:** *칭화대학교(清华大学) 주최 AgentSociety Research Challenge on AI Social Scientists에서 **2등상**을 수상했습니다.*
 
 <span style="color: #888888;">**[2026년 10월]**</span> 🎤 **학술 활동:** *싱가포르 난양이공대학교(NTU)에서 열린 2026년 아시아공공행정학회(AAPA) 연례학술대회에서 논문 "To Share or to Enclose? National Policy Mixes and the Openness of AI Research in the AGI Transition"을 발표했습니다.*
 
