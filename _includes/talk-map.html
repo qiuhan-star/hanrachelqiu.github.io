@@ -129,6 +129,8 @@
   .talkmap-jaxis .date.date--ghost { visibility:hidden; }
   /* year divider inside the timeline (full-width band aligned with the spine) */
   .talkmap-jyear { width:100%; box-sizing:border-box; margin:16px 0 4px; padding:5px 0 6px 12px; border-left:4px solid var(--accent); font-size:1.05rem; font-weight:800; color:var(--text-primary); letter-spacing:.02em; }
+  .jyear-up { display:inline-block; margin-left:10px; padding:2px 9px; border-radius:999px; font-size:.72rem; font-weight:600; letter-spacing:0; vertical-align:2px; background:#eff6ff; color:#1d4ed8; border:1px solid #bfdbfe; }
+  :root[data-theme="dark"] .jyear-up { background:#172554; color:#bfdbfe; border-color:#1e3a8a; }
   .talkmap-jyear:first-child { margin-top:2px; }
   :root[data-theme="dark"] .talkmap-jyear { color:#e2e8f0; }
   .talkmap-jaxis .loc { font-size:.8rem; color:var(--text-secondary); margin-top:2px; display:flex; justify-content:flex-end; align-items:center; gap:5px; }
@@ -604,7 +606,10 @@ function renderJourney(){
     var year = (t.date || '').slice(0,4);
     var slug = (t.permalink || ('t' + idx)).replace(/\/$/, '').split('/').pop() || ('t' + idx);
     if(year && year !== prevYear){
-      html += '<div class="talkmap-jyear">' + escapeHtml(year) + '</div>';
+      var isUpcomingYear = parseInt(year, 10) > parseInt(TODAY.slice(0,4), 10);
+      html += '<div class="talkmap-jyear">' + escapeHtml(year)
+        + (isUpcomingYear ? '<span class="jyear-up">' + escapeHtml(isZh ? '即将参加' : 'Upcoming') + '</span>' : '')
+        + '</div>';
       prevYear = year;
     }
     var titleHtml = escapeHtml(dispTitle(t));
