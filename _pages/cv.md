@@ -12,7 +12,6 @@ redirect_from:
 
 <style>
   .cv-hero { margin: 0 0 1.75rem 0; }
-  .cv-hero h1 { margin: 0 0 .35rem 0; font-size: 2rem; }
   .cv-sub { margin: 0 0 1.1rem 0; color: var(--text-secondary, #555); font-size: 1.02rem; }
   .cv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 .8rem 0; }
   .cv-btn, .cv-btn:visited {
@@ -40,7 +39,6 @@ redirect_from:
 </style>
 
 <div class="cv-hero">
-  <h1>Curriculum Vitae</h1>
   <p class="cv-sub"><span data-lang="en">Han (Rachel) Qiu · Ph.D. Student in Public Administration · Zhejiang University</span><span data-lang="zh">邱涵 · 浙江大学公共管理专业博士研究生</span><span data-lang="ko">한치우 · 저장대학교 공공관리학 박사과정</span></p>
   <div class="cv-actions">
     <a class="cv-btn" href="{{ '/files/CV_HanQiu.pdf' | absolute_url }}" target="_blank" rel="noopener"><span data-lang="en">📄 Download Full CV (PDF)</span><span data-lang="zh">📄 下载完整简历（PDF）</span><span data-lang="ko">📄 전체 이력서 다운로드 (PDF)</span></a>
