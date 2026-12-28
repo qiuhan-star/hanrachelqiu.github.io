@@ -608,7 +608,7 @@ function renderJourney(){
     if(year && year !== prevYear){
       var isUpcomingYear = parseInt(year, 10) > parseInt(TODAY.slice(0,4), 10);
       html += '<div class="talkmap-jyear">' + escapeHtml(year)
-        + (isUpcomingYear ? '<span class="jyear-up">' + escapeHtml(isZh ? '即将参加' : 'Upcoming') + '</span>' : '')
+        + (isUpcomingYear ? '<span class="jyear-up">' + escapeHtml(isZh ? '即将参加' : 'Forthcoming') + '</span>' : '')
         + '</div>';
       prevYear = year;
     }
@@ -665,7 +665,7 @@ function renderSummary(){
     un.innerHTML = upcomingTalks.length
       ? ' · ' + (isZh
           ? '另有 <strong>' + upcomingTalks.length + '</strong> 场已接收待报告'
-          : '+ <strong>' + upcomingTalks.length + '</strong> accepted (upcoming)')
+          : '+ <strong>' + upcomingTalks.length + '</strong> accepted (forthcoming)')
       : '';
   }
 }
