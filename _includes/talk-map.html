@@ -451,10 +451,6 @@ var state = { facet:'all', facetValue:null, query:'', sort:'desc', expandAll:fal
 /* scope (International / Domestic) and role (Presenter / Co-author presented / Accepted) labels */
 var SCOPE_LABEL = { international:{ en:'International', zh:'国际' }, domestic:{ en:'Domestic', zh:'国内' } };
 var ROLE_LABEL = { coauthor:{ en:'Presented by Co-author', zh:'合作者报告' }, accepted:{ en:'Accepted · Not Presented', zh:'已接收 · 未到场' } };
-function scopePill(t){
-  var s = SCOPE_LABEL[t.scope || 'domestic'] || SCOPE_LABEL.domestic;
-  return '<span class="pill ' + (t.scope === 'international' ? 'scope-i' : 'scope-d') + '">' + escapeHtml(isZh ? s.zh : s.en) + '</span>';
-}
 /* status pill: own presented talks show no badge; only special states get one */
 function rolePill(t){
   var upcoming = t.date > TODAY;
