@@ -21,7 +21,6 @@ redirect_from:
     font-weight: 600; font-size: 15px;
   }
   .cv-btn:hover, .cv-btn:focus { background: #3f5fc0; color: #fff !important; text-decoration: none !important; opacity: 1; }
-  .cv-desc { color: var(--text-secondary, #555); font-size: .95rem; margin: 0; }
   .cv-dl { color: var(--text-secondary, #888); font-size: .85rem; }
   .cv-preview-head { margin: 2rem 0 .8rem 0; font-size: 1.15rem; }
   .cv-frame-wrap { border: 1px solid var(--border-subtle, #e2e8f0); border-radius: 10px; overflow: hidden; background: var(--bg-raised, #fff); }
@@ -44,7 +43,6 @@ redirect_from:
     <a class="cv-btn" href="{{ '/files/CV_HanQiu.pdf' | absolute_url }}" target="_blank" rel="noopener"><span data-lang="en">📄 Download Full CV (PDF)</span><span data-lang="zh">📄 下载完整简历（PDF）</span><span data-lang="ko">📄 전체 이력서 다운로드 (PDF)</span></a>
     <span class="cv-dl" id="cv-dl"><span data-lang="en" class="dl-en">↓ 0 downloads</span><span data-lang="zh" class="dl-zh">↓ 下载 0 次</span><span data-lang="ko" class="dl-ko">↓ 다운로드 0회</span></span>
   </div>
-  <p class="cv-desc"><span data-lang="en">Complete academic background, publications, research experience, and conference presentations.</span><span data-lang="zh">完整学术背景、发表论文、研究经历与会议报告。</span><span data-lang="ko">학력 배경, 논문, 연구 경력 및 학술 발표를 포함한 전체 이력서입니다.</span></p>
 </div>
 
 <h2 class="cv-preview-head"><span data-lang="en">CV Preview</span><span data-lang="zh">简历预览</span><span data-lang="ko">이력서 미리보기</span></h2>
