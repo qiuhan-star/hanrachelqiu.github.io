@@ -648,17 +648,14 @@ function renderJourney(){
 
 /* ---- text / List panel removed: UI exposes only Timeline + By City ---- */
 
-/* summary line: past count + upcoming note; year range spans past and accepted talks */
+/* summary line: past count and its year range only; upcoming noted separately */
 function renderSummary(){
   var pc = document.getElementById('tmPastCount');
   if(pc){ pc.textContent = pastTalks.length; }
   var yr = document.getElementById('tmYearRange');
-  if(yr){
-    var all = pastTalks.concat(upcomingTalks);
-    if(all.length){
-      var ys = all.map(function(t){ return t.date.slice(0,4); }).sort();
-      yr.textContent = ys[0] + '–' + ys[ys.length-1];
-    }
+  if(yr && pastTalks.length){
+    var ys = pastTalks.map(function(t){ return t.date.slice(0,4); }).sort();
+    yr.textContent = ys[0] + '–' + ys[ys.length-1];
   }
   var un = document.getElementById('tmUpcomingNote');
   if(un){
