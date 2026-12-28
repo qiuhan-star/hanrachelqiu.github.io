@@ -255,8 +255,9 @@
 
 <div id="talkMapWrap">
   {% assign talk_items = site.talks | where_exp: "t", "t.lang != 'zh-CN'" %}
-  {% assign _yrs = talk_items | map: 'date' | sort %}
-  <p class="talkmap-summary"><strong id="tmPastCount">{{ talk_items.size }}</strong> <span data-lang="en">Talks &amp; Presentations</span><span data-lang="zh">场报告</span> (<span id="tmYearRange">{{ _yrs.first | date: '%Y' }}–{{ _yrs.last | date: '%Y' }}</span>)<span id="tmUpcomingNote"></span></p>
+  {% assign _past = talk_items | where_exp: "t", "t.date <= site.time" %}
+  {% assign _yrs = _past | map: 'date' | sort %}
+  <p class="talkmap-summary"><strong id="tmPastCount">{{ _past.size }}</strong> <span data-lang="en">Talks &amp; Presentations</span><span data-lang="zh">场报告</span> (<span id="tmYearRange">{{ _yrs.first | date: '%Y' }}–{{ _yrs.last | date: '%Y' }}</span>)<span id="tmUpcomingNote"></span></p>
 
   <div class="tm-bar">
     <div class="talkmap-seg" id="talkMapSeg">
