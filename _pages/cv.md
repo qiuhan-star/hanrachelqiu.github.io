@@ -15,12 +15,13 @@ redirect_from:
   .cv-hero h1 { margin: 0 0 .35rem 0; font-size: 2rem; }
   .cv-sub { margin: 0 0 1.1rem 0; color: var(--text-secondary, #555); font-size: 1.02rem; }
   .cv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 .8rem 0; }
-  .cv-btn {
-    display: inline-block; background: var(--accent, #5a7cd8); color: #fff;
-    padding: 11px 20px; border-radius: 8px; text-decoration: none;
+  .cv-btn, .cv-btn:visited {
+    display: inline-block; background: var(--accent, #5a7cd8);
+    color: #fff !important; text-decoration: none !important;
+    padding: 11px 20px; border-radius: 8px;
     font-weight: 600; font-size: 15px;
   }
-  .cv-btn:hover { opacity: .9; color: #fff; }
+  .cv-btn:hover, .cv-btn:focus { background: #3f5fc0; color: #fff !important; text-decoration: none !important; opacity: 1; }
   .cv-desc { color: var(--text-secondary, #555); font-size: .95rem; margin: 0; }
   .cv-dl { color: var(--text-secondary, #888); font-size: .85rem; }
   .cv-preview-head { margin: 2rem 0 .8rem 0; font-size: 1.15rem; }
