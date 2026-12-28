@@ -1,7 +1,7 @@
 ---
 title: "拥抱敏捷治理：培育创新并应对生成式人工智能在高等教育中的挑战"
 collection: talks
-type: "在第6届成智研究生学术沙龙上做报告"
+type: "第6届成智研究生学术沙龙"
 kind: seminar
 scope: "domestic"
 role: "presenter"

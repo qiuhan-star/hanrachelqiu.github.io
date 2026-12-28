@@ -2,7 +2,7 @@
 title: "为参与而设计：公民如何在协同生产项目中做出选择"
 collection: talks
 lang: zh-CN
-type: "论文已被国际公共管理研究学会（IRSPM）2027 年会新研究者分论坛（New Researchers Panel）接收"
+type: "国际公共管理研究学会（IRSPM）2027 年会新研究者分论坛（New Researchers Panel）"
 kind: conference
 scope: "international"
 role: "accepted"

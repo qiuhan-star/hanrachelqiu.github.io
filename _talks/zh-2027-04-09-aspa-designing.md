@@ -2,7 +2,7 @@
 title: "为参与而设计：公民如何在协同生产项目中做出选择的联合实验"
 collection: talks
 lang: zh-CN
-type: "论文已被美国公共行政学会（ASPA）2027 年会接收，将于会议期间报告"
+type: "美国公共行政学会（ASPA）2027 年会"
 kind: conference
 scope: "international"
 role: "accepted"

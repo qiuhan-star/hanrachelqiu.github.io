@@ -2,7 +2,7 @@
 title: "培训能否带来改变？天花板效应下提升养老志愿服务意愿"
 collection: talks
 lang: zh-CN
-type: "论文已被 2027 年公共管理研究会议（PMRC）接收"
+type: "2027 年公共管理研究会议（PMRC）"
 kind: conference
 scope: "international"
 role: "accepted"

@@ -2,7 +2,7 @@
 title: "为参与而设计：公民如何在协同生产项目中做出选择"
 collection: talks
 lang: zh-CN
-type: "与 Xinying Song 合作的论文已被 2027 年公共管理研究会议（PMRC）接收"
+type: "2027 年公共管理研究会议（PMRC）· 与 Xinying Song 合作"
 kind: conference
 scope: "international"
 role: "accepted"

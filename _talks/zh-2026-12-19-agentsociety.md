@@ -2,7 +2,7 @@
 title: "AI 智能体能模拟人类慈善捐赠决策吗？来自人机比较与多智能体模拟的证据"
 collection: talks
 lang: zh-CN
-type: "在第八届全国计算社会科学论坛暨第二届「人工智能与社会科学」学术论坛的 AgentSociety Research Challenge 赛道做报告"
+type: "第八届全国计算社会科学论坛暨第二届「人工智能与社会科学」学术论坛 · AgentSociety Research Challenge 赛道"
 kind: conference
 scope: "domestic"
 role: "presenter"

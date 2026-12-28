@@ -2,7 +2,7 @@
 title: "To Share or to Enclose? National Policy Mixes and the Openness of AI Research in the AGI Transition"
 title_zh: "共享还是圈占？国家政策组合与 AGI 转型中 AI 研究的开放性"
 collection: talks
-type: "Presenter at the 2026 Annual Conference of the Asian Association for Public Administration (AAPA)"
+type: "2026 Annual Conference of the Asian Association for Public Administration (AAPA)"
 kind: conference
 scope: "international"
 role: "presenter"
