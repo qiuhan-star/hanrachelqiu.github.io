@@ -2,7 +2,7 @@
 title: "Can Training Make a Difference? Enhancing Elder-Care Volunteering Willingness under a Ceiling Effect"
 title_zh: "培训能否带来改变？天花板效应下提升养老志愿服务意愿"
 collection: talks
-type: "2027 Public Management Research Conference (PMRC)"
+type: "2027 Public Management Research Conference (PMRC) · Upcoming"
 kind: conference
 scope: "international"
 role: "accepted"
