@@ -291,11 +291,6 @@
 
   <div class="talkmap-dynfilter" id="talkMapDyn"></div>
 
-  <div id="upcomingWrap" style="display:none">
-    <div class="talkmap-yh"><span data-lang="en">🔜 Upcoming Presentations</span><span data-lang="zh">🔜 即将进行的报告</span></div>
-    <div id="upcomingList"></div>
-  </div>
-
   <div class="talkmap-panel" id="panel-wall"></div>
   <div class="talkmap-panel" id="panel-journey"></div>
 </div>
@@ -473,7 +468,11 @@ function scopePill(t){
 function rolePill(t){
   var r = ROLE_LABEL[t.role || 'presenter'];
   if(!r) return '';
-  return '<span class="pill role-' + (t.role === 'accepted' ? 'acc' : 'co') + '">' + escapeHtml(isZh ? r.zh : r.en) + '</span>';
+  var isUpcoming = t.date > TODAY;
+  var label = isZh
+    ? (isUpcoming ? '已接收 · 待报告' : r.zh)
+    : (isUpcoming ? 'Accepted · Upcoming' : r.en);
+  return '<span class="pill role-' + (t.role === 'accepted' ? 'acc' : 'co') + '">' + escapeHtml(label) + '</span>';
 }
 function kindLabel(k){
   var m = isZh
@@ -608,7 +607,8 @@ function renderJourney(){
     return '<span class="pill ' + cls + '">' + kindLabel(k) + '</span>';
   }
   var dir = (state.sort === 'asc') ? 1 : -1;
-  var items = geoTalks.filter(matches).slice().sort(function(a,b){ return a.date < b.date ? -dir : (a.date > b.date ? dir : 0); });
+  /* timeline integrates both past (presented) and future (accepted) talks */
+  var items = geoTalks.concat(upcomingTalks).filter(matches).slice().sort(function(a,b){ return a.date < b.date ? -dir : (a.date > b.date ? dir : 0); });
   if(items.length === 0){ document.getElementById('panel-journey').innerHTML = talkmapEmptyState(); return; }
   var html = '<div class="talkmap-jtrack">';
   var prevYear = null;
@@ -656,35 +656,17 @@ function renderJourney(){
 
 /* ---- text / List panel removed: UI exposes only Timeline + By City ---- */
 
-/* ---- upcoming presentations: future-dated talks (e.g. accepted, not yet presented) ---- */
-function renderUpcoming(){
-  var wrap = document.getElementById('upcomingWrap');
-  if(!upcomingTalks.length){ wrap.style.display = 'none'; return; }
-  var h = '';
-  upcomingTalks.forEach(function(t){
-    var titleHtml = escapeHtml(dispTitle(t));
-    if(t.permalink){ titleHtml = '<a href="' + escapeHtml(t.permalink) + '">' + titleHtml + '</a>'; }
-    var status = '<span class="upcoming-status">' + escapeHtml(isZh ? '已接收待报告' : 'Accepted for presentation') + '</span>';
-    var typeLine = (isZh ? (t.type_zh || t.conf) : t.conf) || '';
-    h += '<div class="upcoming-card"><div class="t">' + titleHtml + '</div>'
-      + '<div class="m">' + status + '<span>' + escapeHtml(t.date) + '</span></div>'
-      + (typeLine ? '<div class="m">' + escapeHtml(typeLine) + '</div>' : '')
-      + '<div class="venue">' + escapeHtml(fullVenue(t)) + (dispLoc(t) ? ', ' + escapeHtml(dispLoc(t)) : '') + '</div>'
-      + resRow(t)
-      + '</div>';
-  });
-  document.getElementById('upcomingList').innerHTML = h;
-  wrap.style.display = '';
-}
-
-/* summary line: count only past (completed) talks; upcoming listed separately */
+/* summary line: past count + upcoming note; year range spans past and accepted talks */
 function renderSummary(){
   var pc = document.getElementById('tmPastCount');
   if(pc){ pc.textContent = pastTalks.length; }
   var yr = document.getElementById('tmYearRange');
-  if(yr && pastTalks.length){
-    var ys = pastTalks.map(function(t){ return t.date.slice(0,4); }).sort();
-    yr.textContent = ys[0] + '–' + ys[ys.length-1];
+  if(yr){
+    var all = pastTalks.concat(upcomingTalks);
+    if(all.length){
+      var ys = all.map(function(t){ return t.date.slice(0,4); }).sort();
+      yr.textContent = ys[0] + '–' + ys[ys.length-1];
+    }
   }
   var un = document.getElementById('tmUpcomingNote');
   if(un){
@@ -696,7 +678,7 @@ function renderSummary(){
   }
 }
 
-function renderAll(){ renderWall(); renderJourney(); renderUpcoming(); renderSummary(); }
+function renderAll(){ renderWall(); renderJourney(); renderSummary(); }
 function setAccOpen(acc, open){
   acc.classList.toggle('open', open);
   var chev = acc.querySelector('.talkmap-chev');
