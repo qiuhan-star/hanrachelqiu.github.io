@@ -5,7 +5,7 @@ author_profile: true
 ---
 
 <div data-lang="en" markdown="1">
-## Research Projects
+## Zhejiang University · Ph.D. in Public Administration (2025 – Present)
 
 ### AI Agents and Charitable Giving Decisions
 *Research Team Leader (Advisor: Zhongsheng Wu)* · *Zhejiang University* · *Oct. 2026 – Present*
@@ -25,6 +25,8 @@ author_profile: true
 - Used case analysis, in-depth interviews, and focus groups to examine the organizational development of state-owned enterprise volunteering projects.
 - Analyzed challenges including fragmented implementation, limited communication impact, and weak sustainability, and explored pathways for more coordinated and sustainable project development.
 
+## Xiamen University · M.A. in Public Administration (2022 – 2025)
+
 ### Digital Government and Megacity Governance
 *Research Assistant, Digital Governance Lab (Advisor: Wenxuan Yu)* · *National Social Science Fund of China Major Project 24&ZD189* · *Sept. 2022 – Jun. 2025*
 - Led a comparative study of megacity governance in London, Tokyo, Singapore, and New York; assessed the transferability of their models to a China-centered urban-governance theory.
@@ -36,6 +38,8 @@ author_profile: true
 - Surveyed 150 local fishermen and conducted 20 in-depth interviews with enforcement personnel.
 - Developed a framework combining policy implementation and emotional governance; the case was selected as a **Top 20% finalist** in the 8th China Graduate MPA Case Competition.
 
+## Hainan University & Arizona State University · Dual Bachelor's Degrees (2018 – 2022)
+
 ### Cross-Boundary Collaboration and Social Co-Governance
 *Research Assistant, Cross-Boundary Collaboration & Social Innovation Lab (Advisor: Haiying Lin, Hainan University)* · *Hainan Provincial Natural Science Foundation 720RC566; National Social Science Fund of China Major Project 20&ZD116* · *2021 – 2022*
 - Conducted field research in He Le Town, Wanning; designed surveys and a data-analysis framework to assess the effectiveness of co-construction, co-governance, and sharing.
@@ -44,7 +48,7 @@ author_profile: true
 </div>
 
 <div data-lang="zh" markdown="1">
-## 研究项目
+## 浙江大学 · 行政管理博士研究生（2025 – 至今）
 
 ### AI 智能体与慈善捐赠决策
 *课题组负责人（导师：吴中盛）* · *浙江大学* · *2026年10月 – 至今*
@@ -64,6 +68,8 @@ author_profile: true
 - 综合运用案例分析、深度访谈与焦点小组，考察国有企业志愿服务项目的组织化发展。
 - 分析项目实施碎片化、传播效能有限和可持续性不足等问题，探讨提升项目协同性与可持续性的组织发展路径。
 
+## 厦门大学 · 行政管理硕士（2022 – 2025）
+
 ### 数字政府与大都市治理
 *数字治理实验室研究助理（导师：于文轩）* · *国家社科基金重大项目 24&ZD189* · *2022年9月 – 2025年6月*
 - 牵头伦敦、东京、新加坡、纽约的大都市治理比较研究，评估其模式向中国特色城市治理理论的适用性。
@@ -75,6 +81,8 @@ author_profile: true
 - 对 150 名当地渔民开展问卷调查，并对 20 名执法人员进行深度访谈。
 - 运用政策执行与情感治理理论构建分析框架；该案例入选**第八届中国研究生公共管理案例大赛全国前 20%（入围）**。
 
+## 海南大学 & 亚利桑那州立大学 · 双学士学位（2018 – 2022）
+
 ### 跨界协作与社会共治
 *跨界协作与社会创新实验室研究助理（导师：林海英，海南大学）* · *海南省自然科学基金 720RC566；国家社科基金重大项目 20&ZD116* · *2021 – 2022*
 - 赴万宁和乐镇开展实地调研，设计问卷与数据分析框架，测度共建共治共享机制成效。
@@ -82,7 +90,7 @@ author_profile: true
 </div>
 
 <div data-lang="ko" markdown="1">
-## 연구 프로젝트
+## 저장대학교 · 행정관리 박사과정 (2025 – 현재)
 
 ### AI 에이전트와 자선 기부 의사결정
 *연구팀 리더 (지도교수: 우중성)* · *저장대학교* · *2026년 10월 – 현재*
@@ -102,6 +110,8 @@ author_profile: true
 - 사례 분석, 심층 인터뷰, 포커스 그룹을 활용하여 국유기업 자원봉사 프로젝트의 조직적 발전을 검토했습니다.
 - 사업 실행의 파편화, 제한적인 소통 효과, 지속가능성 부족 등의 과제를 분석하고 프로젝트의 협력성과 지속가능성을 높이기 위한 조직 발전 경로를 모색했습니다.
 
+## 샤먼대학교 · 행정관리 석사 (2022 – 2025)
+
 ### 디지털 정부와 대도시 거버넌스
 *디지털 거버넌스 연구실 연구보조원 (지도교수: 위원쉬안)* · *국가사회과학기금 중대프로젝트 24&ZD189* · *2022년 9월 – 2025년 6월*
 - 런던, 도쿄, 싱가포르, 뉴욕의 대도시 거버넌스 비교 연구를 주도하고, 그 모델의 중국 중심 도시 거버넌스 이론으로의 전이 가능성을 평가했습니다.
@@ -112,6 +122,8 @@ author_profile: true
 *MPA 사례 연구팀 핵심 구성원* · *2023년 10월 – 2024년*
 - 현지 어민 150명을 대상으로 설문조사를 실시하고 집행 인력 20명과 심층 인터뷰를 진행했습니다.
 - 정책 집행 및 정서 거버넌스 분석 틀을 구축했으며, 해당 사례는 **제8회 중국 대학원생 MPA 사례 경진대회 전국 상위 20% 결선 진출작**으로 선정되었습니다.
+
+## 하이난대학교 & 애리조나 주립대학교 · 학사 복수학위 (2018 – 2022)
 
 ### 초경계 협력과 사회 공동 거버넌스
 *초경계 협력 및 사회혁신 연구실 연구보조원 (지도교수: 린하이잉, 하이난대학교)* · *하이난성 자연과학기금 720RC566; 국가사회과학기금 중대프로젝트 20&ZD116* · *2021 – 2022*
