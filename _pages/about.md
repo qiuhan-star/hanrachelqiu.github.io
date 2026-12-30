@@ -127,8 +127,6 @@ redirect_from:
 
 <span style="color: #888888;">**[May 2022]**</span> 🎓 **I've graduated!** *Summa Cum Laude Achievement with Heartfelt Thanks to My Supporters!* 🌟👩‍🎓>> [**View More**]({{ '/news-2022.html' | absolute_url }})
 
-[View all news →]({{ '/year-archive/' | absolute_url }})
-
 </details>
 </section>
 <aside class="home-side" markdown="1">
@@ -209,8 +207,6 @@ redirect_from:
 
 <span style="color: #888888;">**[2022年5月]**</span> 🎓 **我毕业啦！** *以最优等荣誉毕业，衷心感谢一路支持我的人！* 🌟👩‍🎓>> [**查看更多**]({{ '/zh/news-2022.html' | absolute_url }})
 
-[查看全部动态 →]({{ '/zh/year-archive/' | absolute_url }})
-
 </details>
 </section>
 <aside class="home-side" markdown="1">
@@ -290,8 +286,6 @@ redirect_from:
 <span style="color: #888888;">**[2023년 12월]**</span> 🗨️ **학술 살롱:** *단과대학 커뮤니티 내에서 제 연구 통찰을 공유하게 되어 기쁩니다!* >> [**자세히 보기**](https://mp.weixin.qq.com/s/dn-2_kHyLDbNC0hQ042xEw)
 
 <span style="color: #888888;">**[2022년 5월]**</span> 🎓 **졸업했습니다!** *최우등(Summa Cum Laude) 성적으로 졸업하며 저를 지지해 주신 분들께 진심으로 감사드립니다!* 🌟👩‍🎓>> [**더 보기**]({{ '/news-2022.html' | absolute_url }})
-
-[모든 소식 보기 →]({{ '/year-archive/' | absolute_url }})
 
 </details>
 </section>
