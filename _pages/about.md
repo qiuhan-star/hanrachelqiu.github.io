@@ -33,18 +33,53 @@ redirect_from:
   .hero-card{max-width:320px;margin:0 auto}
   .home-side{border-top:1px solid #e8e4dc;padding-top:1.5rem}
   }
+  /* This sheet is included by the home page only. */
+  #main > article.page {
+    float:none; width:100%; max-width:1140px; margin:0 auto;
+    padding:0; box-sizing:border-box;
+  }
+  #main .page__inner-wrap > header .page__title {display:none}
+  #main .home-hero {grid-template-columns:clamp(246px,24%,280px) minmax(0,1fr);gap:clamp(28px,4vw,56px)}
+  #main .home-hero, #main .home-cols {overflow-wrap:anywhere}
+  #main .home-hero > *, #main .home-cols > * {min-width:0}
+  #main .hero-card {width:100%;box-sizing:border-box;padding:24px 12px}
+  #main .hero-card .hero-photo {width:156px;height:156px;margin:0 auto 18px;padding:0}
+  #main .hero-links {font-size:14px;gap:10px}
+  #main .hero-links a,#main .hero-intro p a {color:#246355;text-decoration:none}
+  #main .home-hero a:hover {text-decoration:underline}
+  #main .hero-card .hero-motto {font-size:15px;margin:20px 0 0}
+  #main .hero-intro .hero-name {font:600 clamp(32px,3.5vw,46px)/1.2 Georgia,serif;margin:0 0 20px}
+  #main .hero-zhname {font-size:.65em;white-space:nowrap}
+  #main .hero-intro p {font-size:17px;line-height:1.6;margin:0 0 14px}
+  #main .hero-actions {margin:20px 0 0}
+  #main .hero-actions a {font-size:16px}
+  #main .home-cols {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+  #main .home-cols h2:first-child {margin-top:0}
+  [data-theme="dark"] #main .hero-card, [data-theme="dark"] #main .pill {background:#202e32;border-color:#405455;color:#c9e7df}
+  [data-theme="dark"] #main :is(.hero-links a,.hero-intro p a,.hero-zhname,.hero-motto,.side-note) {color:#b0dbcd}
+  [data-theme="dark"] #main .btn-hero.ghost {color:#b0dbcd!important;border-color:#80b8a7}
+  @media(max-width:860px){
+    #main .home-hero,#main .home-cols {grid-template-columns:minmax(0,1fr);gap:24px}
+    #main .hero-card {max-width:540px;padding:12px;display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;align-items:center}
+    #main .hero-card .hero-photo {width:86px;height:86px;margin:0}
+    #main .hero-links {font-size:13px;gap:6px}
+    #main .hero-card .hero-motto {grid-column:1/-1;font-size:13px;margin:0}
+    #main .hero-motto br {display:none}
+    #main .hero-intro p {font-size:16px}
+    #main .hero-actions a {padding:10px 12px;font-size:14px}
+  }
 </style>
 
 <div data-lang="en" markdown="1">
 <div class="home-hero">
 <aside class="hero-card">
-<img class="hero-photo" src="{{ '/ID-photo.PNG' | absolute_url }}" alt="Han (Rachel) Qiu">
+<img class="hero-photo" src="{{ '/images/ID-photo.PNG' | relative_url }}" alt="Han (Rachel) Qiu">
 <div class="hero-links">
 <a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
 <a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCiD</a>
 <a href="https://www.linkedin.com/in/han-qiu-2b3793336/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
 </div>
-<p class="hero-motto">"Dare to Dream,<br>Fearless in Adversity,<br>Embrace Passion."</p>
+<p class="hero-motto">"Dare to Dream, <br>Fearless in Adversity, <br>Embrace Passion."</p>
 </aside>
 <div class="hero-intro">
 <h1 class="hero-name">Han (Rachel) Qiu <span class="hero-zhname">邱涵</span></h1>
@@ -54,8 +89,8 @@ redirect_from:
 <p>My research focuses on public and nonprofit management, citizen participation and collaborative governance, and government accountability and digital governance. I am particularly interested in how institutional arrangements, organizational practices, and policy interventions shape citizen engagement and public service delivery.</p>
 <p>My work draws on behavioral public administration, survey and field experiments, and quantitative and computational methods. I welcome opportunities for international research collaboration and academic exchange.</p>
 <div class="hero-actions">
-<a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 View CV</a>
-<a class="btn-hero ghost" href="{{ '/portfolio/' | absolute_url }}">Explore Research →</a>
+<a class="btn-hero" href="{{ '/cv/' | relative_url }}">📄 View CV</a>
+<a class="btn-hero ghost" href="{{ '/experience/' | relative_url }}">Explore Research →</a>
 </div>
 </div>
 </div>
@@ -120,7 +155,7 @@ redirect_from:
 <div data-lang="zh" markdown="1">
 <div class="home-hero">
 <aside class="hero-card">
-<img class="hero-photo" src="{{ '/ID-photo.PNG' | absolute_url }}" alt="邱涵 Han (Rachel) Qiu">
+<img class="hero-photo" src="{{ '/images/ID-photo.PNG' | relative_url }}" alt="邱涵 Han (Rachel) Qiu">
 <div class="hero-links">
 <a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
 <a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCiD</a>
@@ -136,8 +171,8 @@ redirect_from:
 <p>我的研究聚焦公共与非营利组织管理、公民参与与协同治理、政府问责与数字治理。我尤其关注制度安排、组织实践与政策干预如何塑造公民参与和公共服务供给。</p>
 <p>我的研究路径结合了行为公共管理学、调查与田野实验，以及定量与计算方法。欢迎国际研究合作与学术交流的机会。</p>
 <div class="hero-actions">
-<a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 查看简历</a>
-<a class="btn-hero ghost" href="{{ '/portfolio/' | absolute_url }}">了解研究 →</a>
+<a class="btn-hero" href="{{ '/cv/' | relative_url }}">📄 查看简历</a>
+<a class="btn-hero ghost" href="{{ '/experience/' | relative_url }}">了解研究 →</a>
 </div>
 </div>
 </div>
@@ -202,13 +237,13 @@ redirect_from:
 <div data-lang="ko" markdown="1">
 <div class="home-hero">
 <aside class="hero-card">
-<img class="hero-photo" src="{{ '/ID-photo.PNG' | absolute_url }}" alt="한치우 Han (Rachel) Qiu">
+<img class="hero-photo" src="{{ '/images/ID-photo.PNG' | relative_url }}" alt="한치우 Han (Rachel) Qiu">
 <div class="hero-links">
 <a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
 <a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCiD</a>
 <a href="https://www.linkedin.com/in/han-qiu-2b3793336/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
 </div>
-<p class="hero-motto">"꿈을 향해 도전하고,<br>역경을 두려워하지 않으며,<br>열정을 품습니다."</p>
+<p class="hero-motto">"꿈을 향해 도전하고, <br>역경을 두려워하지 않으며, <br>열정을 품습니다."</p>
 </aside>
 <div class="hero-intro">
 <h1 class="hero-name">한치우 <span class="hero-zhname">邱涵 Han (Rachel) Qiu</span></h1>
@@ -218,8 +253,8 @@ redirect_from:
 <p>제 연구는 공공 및 비영리 조직 관리, 시민 참여와 협력 거버넌스, 정부 책무성과 디지털 거버넌스에 초점을 두고 있습니다. 특히 제도적 설계, 조직 관행, 정책 개입이 시민 참여와 공공서비스 제공에 어떤 영향을 미치는지에 큰 관심을 가지고 있습니다.</p>
 <p>저의 연구는 행동 공공행정학, 설문 및 현장 실험, 그리고 정량적·계산적 방법론을 기반으로 합니다. 국제 연구 협력과 학술 교류의 기회를 언제든 환영합니다.</p>
 <div class="hero-actions">
-<a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 이력서 보기</a>
-<a class="btn-hero ghost" href="{{ '/portfolio/' | absolute_url }}">연구 알아보기 →</a>
+<a class="btn-hero" href="{{ '/cv/' | relative_url }}">📄 이력서 보기</a>
+<a class="btn-hero ghost" href="{{ '/experience/' | relative_url }}">연구 알아보기 →</a>
 </div>
 </div>
 </div>
