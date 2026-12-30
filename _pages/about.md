@@ -1,44 +1,67 @@
 ---
 permalink: /
 title: "About"
-author_profile: true
+author_profile: false
 redirect_from: 
   - /about/
   - /about.html
 ---
-<div data-lang="en" markdown="1">
 <style>
-  /* 中文名拼音上标放大，便于阅读 */
-  ruby rt { font-size: 0.8em; font-weight: 500; }
-  /* 两个汉字之间的拼音间距：用 px 精确控制（已去掉字面空格，间距=此值） */
-  ruby + ruby { margin-left: 2px; }
+  .home-hero{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:start;margin:0 0 2.2rem 0}
+  .hero-card{background:#faf9f6;border:1px solid #e8e4dc;border-radius:12px;padding:22px 18px;text-align:center}
+  .hero-photo{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:center 30%;margin:0 auto 14px;display:block;border:3px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+  .hero-links{display:flex;flex-direction:column;gap:7px;font-size:.88rem}
+  .hero-links a{color:#2f5d50;text-decoration:none}
+  .hero-links a:hover{text-decoration:underline}
+  .hero-motto{margin:16px 0 0;font-style:italic;font-size:.86rem;line-height:1.5;color:#6b6b5f}
+  .hero-name{margin:0 0 .7em;font-size:2.05rem;line-height:1.2}
+  .hero-zhname{font-weight:400;color:#6b6b5f;font-size:1.35rem}
+  .hero-intro p{margin:0 0 .95em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:1.25rem 0 0}
+  .btn-hero,.btn-hero:visited{display:inline-block;background:#2f5d50;color:#fff!important;padding:10px 18px;border-radius:8px;font-weight:600;font-size:.95rem;text-decoration:none!important}
+  .btn-hero:hover,.btn-hero:focus{background:#254a40;color:#fff!important}
+  .btn-hero.ghost,.btn-hero.ghost:visited{background:transparent;color:#2f5d50!important;border:1.5px solid #2f5d50}
+  .btn-hero.ghost:hover,.btn-hero.ghost:focus{background:rgba(47,93,80,.08);color:#2f5d50!important}
+  .home-cols{display:grid;grid-template-columns:1.6fr 1fr;gap:36px;align-items:start}
+  .home-side h2:first-child{margin-top:0}
+  .tag-pills{display:flex;flex-wrap:wrap;gap:8px;margin:.5rem 0 1.6rem}
+  .pill{background:rgba(47,93,80,.09);color:#2f5d50;border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:500}
+  .pill.alt{background:#f3f0e8;color:#6b6b5f}
+  .side-note{font-size:.9rem;color:#6b6b5f;margin:0 0 .9em}
+  @media(max-width:860px){
+  .home-hero,.home-cols{grid-template-columns:1fr}
+  .hero-card{max-width:320px;margin:0 auto}
+  .home-side{border-top:1px solid #e8e4dc;padding-top:1.5rem}
+  }
 </style>
 
-## Who Am I?
-Hello! I'm Han Qiu (<ruby>邱<rt>Qiū</rt></ruby><ruby>涵<rt>Hán</rt></ruby>), also known as Rachel.
-
-I am currently a Ph.D. student in Public Administration at the [School of Public Affairs](https://www.spa.zju.edu.cn/), [Zhejiang University](https://www.zju.edu.cn/), where I am fortunate to be advised by [Professor Zhongsheng Wu](https://mypage.zju.edu.cn/en/0022142).
-
-I completed my M.A. in Public Administration at the [School of Public Affairs](https://spa.xmu.edu.cn/), [Xiamen University](https://www.xmu.edu.cn/), where I was fortunate to be guided by [Professor Wenxuan Yu](https://spa.xmu.edu.cn/info/1237/3095.htm).
-
-I hold a B.S. degree in Public Service & Public Policy from [Arizona State University](https://www.asu.edu/) (2022) and a B.A. degree in Public Administration from [Hainan University](https://www.hainanu.edu.cn/) (2022), where my advisor was [Professor Haiying Lin](https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm).
-
-My research focuses on public and nonprofit management, citizen participation and collaborative governance, and government accountability and digital governance. I am particularly interested in how institutional arrangements, organizational practices, and policy interventions shape citizen engagement and public service delivery. [**Read More**]({{ '/portfolio/' | absolute_url }})
-
-My work draws on behavioral public administration, survey and field experiments, and quantitative and computational methods.
-
-I welcome opportunities for international research collaboration and academic exchange. If you are interested in my work or would like to connect, please feel free to reach out to me at rachel.hanqiu@gmail.com!
-
-## When I'm Not Working:
-- I am a fervent advocate for social justice and a firm believer in the transformative power of public service. Committed to public welfare, I am constantly seeking ways to contribute to my community and make a real difference.
-- In my free time, I enjoy Latin dance, surfing, running, photography, and sketching.
-- I am also passionate about learning new languages: German, Korean, and Japanese.
-<br><br>
-
-🔥 Latest News
-======
-<!-- 在此处添加你 2025–2026 的新动态（复制下面格式，去掉注释符号即可）： -->
-<!-- <span style="color: #888888;">**[MON. YEAR]**</span> 📌 **标题** >> [**View**](链接) -->
+<div data-lang="en" markdown="1">
+<div class="home-hero">
+<aside class="hero-card">
+<img class="hero-photo" src="{{ '/ID-photo.PNG' | absolute_url }}" alt="Han (Rachel) Qiu">
+<div class="hero-links">
+<a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
+<a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCiD</a>
+<a href="https://www.linkedin.com/in/han-qiu-2b3793336/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+</div>
+<p class="hero-motto">"Dare to Dream,<br>Fearless in Adversity,<br>Embrace Passion."</p>
+</aside>
+<div class="hero-intro">
+<h1 class="hero-name">Han (Rachel) Qiu <span class="hero-zhname">邱涵</span></h1>
+<p>Welcome! I am a Ph.D. student in Public Administration at the <a href="https://www.spa.zju.edu.cn/">School of Public Affairs</a>, <a href="https://www.zju.edu.cn/">Zhejiang University</a>, where I am fortunate to be advised by <a href="https://mypage.zju.edu.cn/en/0022142">Professor Zhongsheng Wu</a>.</p>
+<p>I completed my M.A. in Public Administration at the <a href="https://spa.xmu.edu.cn/">School of Public Affairs</a>, <a href="https://www.xmu.edu.cn/">Xiamen University</a>, where I was fortunate to be guided by <a href="https://spa.xmu.edu.cn/info/1237/3095.htm">Professor Wenxuan Yu</a>.</p>
+<p>I hold a B.S. degree in Public Service &amp; Public Policy from <a href="https://www.asu.edu/">Arizona State University</a> (2022) and a B.A. degree in Public Administration from <a href="https://www.hainanu.edu.cn/">Hainan University</a> (2022), where my advisor was <a href="https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm">Professor Haiying Lin</a>.</p>
+<p>My research focuses on public and nonprofit management, citizen participation and collaborative governance, and government accountability and digital governance. I am particularly interested in how institutional arrangements, organizational practices, and policy interventions shape citizen engagement and public service delivery.</p>
+<p>My work draws on behavioral public administration, survey and field experiments, and quantitative and computational methods. I welcome opportunities for international research collaboration and academic exchange.</p>
+<div class="hero-actions">
+<a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 View CV</a>
+<a class="btn-hero ghost" href="{{ '/portfolio/' | absolute_url }}">Explore Research →</a>
+</div>
+</div>
+</div>
+<div class="home-cols">
+<section class="home-news" markdown="1">
+<h2>🔥 Latest News</h2>
 
 <span style="color: #888888;">**[DEC. 2026]**</span> 🏆 **Academic Achievement:** *Received the **Second Prize** in the AgentSociety Research Challenge on AI Social Scientists, hosted by Tsinghua University.*
 
@@ -70,34 +93,57 @@ I welcome opportunities for international research collaboration and academic ex
 [View all news →]({{ '/year-archive/' | absolute_url }})
 
 </details>
+</section>
+<aside class="home-side" markdown="1">
+<h2>🎯 Research Interests</h2>
+<div class="tag-pills">
+<span class="pill">Public & Nonprofit Management</span>
+<span class="pill">Citizen Participation & Collaborative Governance</span>
+<span class="pill">Government Accountability & Digital Governance</span>
+</div>
+<h2>🌿 Beyond Academia</h2>
+<p class="side-note">A firm believer in the transformative power of public service, committed to making a real difference in the community.</p>
+<div class="tag-pills">
+<span class="pill alt">💃 Latin Dance</span>
+<span class="pill alt">🏄 Surfing</span>
+<span class="pill alt">🏃 Running</span>
+<span class="pill alt">📷 Photography</span>
+<span class="pill alt">✏️ Sketching</span>
+<span class="pill alt">🇩🇪 German</span>
+<span class="pill alt">🇰🇷 Korean</span>
+<span class="pill alt">🇯🇵 Japanese</span>
+</div>
+</aside>
+</div>
 </div>
 
 <div data-lang="zh" markdown="1">
-## 我是谁？
-你好！我是邱涵（Han Qiu），英文名 Rachel。
-
-现为[浙江大学](https://www.zju.edu.cn/)[公共管理学院](https://www.spa.zju.edu.cn/)行政管理专业博士研究生，导师为[吴中盛教授](https://mypage.zju.edu.cn/en/0022142)。
-
-硕士阶段就读于[厦门大学](https://www.xmu.edu.cn/)[公共管理学院](https://spa.xmu.edu.cn/)行政管理专业，导师为[于文轩教授](https://spa.xmu.edu.cn/info/1237/3095.htm)。
-
-2022 年获[亚利桑那州立大学](https://www.asu.edu/)公共服务与公共政策理学学士与[海南大学](https://www.hainanu.edu.cn/)行政管理文学学士；海南大学期间，导师为[林海英教授](https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm)。
-
-我的研究聚焦公共与非营利组织管理、公民参与与协同治理、政府问责与数字治理。我尤其关注制度安排、组织实践与政策干预如何塑造公民参与和公共服务供给。[**了解更多**]({{ '/portfolio/' | absolute_url }})
-
-我的研究路径结合了行为公共管理学、调查与田野实验，以及定量与计算方法。
-
-欢迎国际研究合作与学术交流的机会。如对我的研究感兴趣或希望联系，欢迎致信 rachel.hanqiu@gmail.com！
-
-## 工作之外：
-- 我坚信社会公平，也看重公共服务的价值。出于对公共福祉的关切，我始终希望借助专业所长，为社群带来切实的改变。
-- 闲暇时，我喜欢拉丁舞、冲浪、跑步、摄影与速写。
-- 我也热爱语言学习，目前正在学习德语、韩语与日语。
-<br><br>
-
-🔥 最新动态
-======
-<!-- 在此处添加你 2025–2026 的新动态（复制下面格式，去掉注释符号即可）： -->
-<!-- <span style="color: #888888;">**[月. 年]**</span> 📌 **标题** >> [**查看**](链接) -->
+<div class="home-hero">
+<aside class="hero-card">
+<img class="hero-photo" src="{{ '/ID-photo.PNG' | absolute_url }}" alt="邱涵 Han (Rachel) Qiu">
+<div class="hero-links">
+<a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
+<a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCiD</a>
+<a href="https://www.linkedin.com/in/han-qiu-2b3793336/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+</div>
+<p class="hero-motto">"敢于梦想，<br>无惧逆境，<br>拥抱热爱。"</p>
+</aside>
+<div class="hero-intro">
+<h1 class="hero-name">邱涵 <span class="hero-zhname">Han (Rachel) Qiu</span></h1>
+<p>你好！我是邱涵（Han Qiu），英文名 Rachel。现为<a href="https://www.zju.edu.cn/">浙江大学</a><a href="https://www.spa.zju.edu.cn/">公共管理学院</a>行政管理专业博士研究生，导师为<a href="https://mypage.zju.edu.cn/en/0022142">吴中盛教授</a>。</p>
+<p>硕士阶段就读于<a href="https://www.xmu.edu.cn/">厦门大学</a><a href="https://spa.xmu.edu.cn/">公共管理学院</a>行政管理专业，导师为<a href="https://spa.xmu.edu.cn/info/1237/3095.htm">于文轩教授</a>。</p>
+<p>2022 年获<a href="https://www.asu.edu/">亚利桑那州立大学</a>公共服务与公共政策理学学士与<a href="https://www.hainanu.edu.cn/">海南大学</a>行政管理文学学士；海南大学期间，导师为<a href="https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm">林海英教授</a>。</p>
+<p>我的研究聚焦公共与非营利组织管理、公民参与与协同治理、政府问责与数字治理。我尤其关注制度安排、组织实践与政策干预如何塑造公民参与和公共服务供给。</p>
+<p>我的研究路径结合了行为公共管理学、调查与田野实验，以及定量与计算方法。欢迎国际研究合作与学术交流的机会。</p>
+<div class="hero-actions">
+<a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 查看简历</a>
+<a class="btn-hero ghost" href="{{ '/portfolio/' | absolute_url }}">了解研究 →</a>
+</div>
+</div>
+</div>
+<div class="home-cols">
+<section class="home-news" markdown="1">
+<h2>🔥 最新动态</h2>
 
 <span style="color: #888888;">**[2026年12月]**</span> 🏆 **学术成果：** *在清华大学主办的 AgentSociety Research Challenge on AI Social Scientists 挑战赛中荣获**二等奖**。*
 
@@ -129,32 +175,57 @@ I welcome opportunities for international research collaboration and academic ex
 [查看全部动态 →]({{ '/zh/year-archive/' | absolute_url }})
 
 </details>
+</section>
+<aside class="home-side" markdown="1">
+<h2>🎯 研究方向</h2>
+<div class="tag-pills">
+<span class="pill">公共与非营利组织管理</span>
+<span class="pill">公民参与与协同治理</span>
+<span class="pill">政府问责与数字治理</span>
+</div>
+<h2>🌿 学术之外</h2>
+<p class="side-note">坚信公共服务的力量，希望为社群带来切实的改变。</p>
+<div class="tag-pills">
+<span class="pill alt">💃 拉丁舞</span>
+<span class="pill alt">🏄 冲浪</span>
+<span class="pill alt">🏃 跑步</span>
+<span class="pill alt">📷 摄影</span>
+<span class="pill alt">✏️ 速写</span>
+<span class="pill alt">🇩🇪 德语</span>
+<span class="pill alt">🇰🇷 韩语</span>
+<span class="pill alt">🇯🇵 日语</span>
+</div>
+</aside>
+</div>
 </div>
 
 <div data-lang="ko" markdown="1">
-## 저는 누구인가요?
-안녕하세요! 저는 한치우(邱涵, Han Qiu)라고 합니다. 영어 이름은 Rachel입니다.
-
-현재 저장대학교(浙江大学) 공공관리대학(公共管理学院) 행정관리 전공 박사과정에 재학 중이며, 우중성(吴中盛) 교수의 지도를 받고 있습니다.
-
-샤먼대학교(厦门大学) 공공관리대학에서 행정관리 석사 학위를 받았으며, 위원쉬안(于文轩) 교수의 지도를 받았습니다.
-
-애리조나 주립대학교(Arizona State University, 2022)에서 공공서비스 및 공공정책 학사, 하이난대학교(海南大学, 2022)에서 행정관리 학사 학위를 받았으며, 지도교수는 린하이잉(林海英) 교수였습니다.
-
-제 연구는 공공 및 비영리 조직 관리, 시민 참여와 협력 거버넌스, 정부 책무성과 디지털 거버넌스에 초점을 두고 있습니다. 특히 제도적 설계, 조직 관행, 정책 개입이 시민 참여와 공공서비스 제공에 어떤 영향을 미치는지에 큰 관심을 가지고 있습니다. [**자세히 보기**]({{ '/portfolio/' | absolute_url }})
-
-저의 연구는 행동 공공행정학, 설문 및 현장 실험, 그리고 정량적·계산적 방법론을 기반으로 합니다.
-
-국제 연구 협력과 학술 교류의 기회를 언제든 환영합니다. 제 연구에 관심이 있으시거나 연락을 원하시면 언제든 rachel.hanqiu@gmail.com으로 연락해 주세요!
-
-## 연구 외 활동:
-- 저는 사회 정의의 열렬한 옹호자이며, 공공 서비스가 지닌 변화의 힘을 굳게 믿습니다. 공공 복지에 헌신하며, 지역사회에 실질적인 변화를 가져올 수 있는 방법을 끊임없이 모색합니다.
-- 여가 시간에는 라틴 댄스, 서핑, 조깅, 사진 촬영, 스케치 등을 즐깁니다.
-- 또한 독일어, 한국어, 일본어 등 새로운 언어 학습에 열정을 갖고 있습니다.
-<br><br>
-
-🔥 최신 소식
-======
+<div class="home-hero">
+<aside class="hero-card">
+<img class="hero-photo" src="{{ '/ID-photo.PNG' | absolute_url }}" alt="한치우 Han (Rachel) Qiu">
+<div class="hero-links">
+<a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
+<a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCiD</a>
+<a href="https://www.linkedin.com/in/han-qiu-2b3793336/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+</div>
+<p class="hero-motto">"꿈을 향해 도전하고,<br>역경을 두려워하지 않으며,<br>열정을 품습니다."</p>
+</aside>
+<div class="hero-intro">
+<h1 class="hero-name">한치우 <span class="hero-zhname">邱涵 Han (Rachel) Qiu</span></h1>
+<p>안녕하세요! 저는 한치우(邱涵, Han Qiu)라고 합니다. 영어 이름은 Rachel입니다. 현재 저장대학교(浙江大学) 공공관리대학(公共管理学院) 행정관리 전공 박사과정에 재학 중이며, 우중성(吴中盛) 교수의 지도를 받고 있습니다.</p>
+<p>샤먼대학교(厦门大学) 공공관리대학에서 행정관리 석사 학위를 받았으며, 위원쉬안(于文轩) 교수의 지도를 받았습니다.</p>
+<p>애리조나 주립대학교(Arizona State University, 2022)에서 공공서비스 및 공공정책 학사, 하이난대학교(海南大学, 2022)에서 행정관리 학사 학위를 받았으며, 지도교수는 린하이잉(林海英) 교수였습니다.</p>
+<p>제 연구는 공공 및 비영리 조직 관리, 시민 참여와 협력 거버넌스, 정부 책무성과 디지털 거버넌스에 초점을 두고 있습니다. 특히 제도적 설계, 조직 관행, 정책 개입이 시민 참여와 공공서비스 제공에 어떤 영향을 미치는지에 큰 관심을 가지고 있습니다.</p>
+<p>저의 연구는 행동 공공행정학, 설문 및 현장 실험, 그리고 정량적·계산적 방법론을 기반으로 합니다. 국제 연구 협력과 학술 교류의 기회를 언제든 환영합니다.</p>
+<div class="hero-actions">
+<a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 이력서 보기</a>
+<a class="btn-hero ghost" href="{{ '/portfolio/' | absolute_url }}">연구 알아보기 →</a>
+</div>
+</div>
+</div>
+<div class="home-cols">
+<section class="home-news" markdown="1">
+<h2>🔥 최신 소식</h2>
 
 <span style="color: #888888;">**[2026년 12월]**</span> 🏆 **학술 성과:** *칭화대학교(清华大学) 주최 AgentSociety Research Challenge on AI Social Scientists에서 **2등상**을 수상했습니다.*
 
@@ -186,4 +257,26 @@ I welcome opportunities for international research collaboration and academic ex
 [모든 소식 보기 →]({{ '/year-archive/' | absolute_url }})
 
 </details>
+</section>
+<aside class="home-side" markdown="1">
+<h2>🎯 연구 관심사</h2>
+<div class="tag-pills">
+<span class="pill">공공·비영리 조직 관리</span>
+<span class="pill">시민 참여와 협력 거버넌스</span>
+<span class="pill">정부 책무성과 디지털 거버넌스</span>
+</div>
+<h2>🌿 연구 외 활동</h2>
+<p class="side-note">공공 서비스가 지닌 변화의 힘을 믿으며, 지역사회에 실질적인 변화를 만들고자 합니다.</p>
+<div class="tag-pills">
+<span class="pill alt">💃 라틴 댄스</span>
+<span class="pill alt">🏄 서핑</span>
+<span class="pill alt">🏃 조깅</span>
+<span class="pill alt">📷 사진</span>
+<span class="pill alt">✏️ 스케치</span>
+<span class="pill alt">🇩🇪 독일어</span>
+<span class="pill alt">🇰🇷 한국어</span>
+<span class="pill alt">🇯🇵 일본어</span>
+</div>
+</aside>
+</div>
 </div>
