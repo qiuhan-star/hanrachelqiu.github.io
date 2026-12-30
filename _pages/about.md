@@ -25,16 +25,19 @@ redirect_from:
   .home-cols{display:grid;grid-template-columns:1.6fr 1fr;gap:36px;align-items:start}
   .home-side h2:first-child{margin-top:0}
   .tag-pills{display:flex;flex-wrap:wrap;gap:8px;margin:.5rem 0 1.6rem}
-  .pill{background:rgba(47,93,80,.09);color:#2f5d50;border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:500}
+  .pill{background:rgba(47,93,80,.06);color:#2f5d50;border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:400}
   .pill.alt{background:#f3f0e8;color:#6b6b5f}
   .side-note{font-size:.9rem;color:#6b6b5f;margin:0 0 .9em}
   .news-table{width:100%;border-collapse:collapse;margin:0}
   #main .news-table{border:none;background:transparent;box-shadow:none}
+  #main .news-table td {font-size:16px}
+  #main .home-news details summary {font-size:14px;color:#246355;font-weight:600}
+  [data-theme="dark"] #main .home-news details summary {color:#b0dbcd}
   #main .news-table tr,
   #main .news-table td,
   #main .news-table th{border:none;background:transparent}
   .news-table td{border:none;padding:7px 0;vertical-align:top;line-height:1.55}
-  .news-table .news-date{white-space:nowrap;width:84px;color:#6b6b5f;font-weight:600;padding-right:14px}
+  .news-table .news-date{white-space:nowrap;width:84px;color:#6b6b5f;font-weight:600;font-size:14px;padding-right:14px}
   .news-table a{font-weight:600}
   .news-sub{margin:1.1rem 0 0;font-size:.92rem;color:#6b6b5f;font-weight:600;letter-spacing:.03em}
   .home-broad{margin:0}
@@ -73,6 +76,14 @@ redirect_from:
   #main .home-broad {border-top:1px solid rgba(115,136,126,.28);padding-top:1.7rem;margin-top:.4rem}
   #main .home-broad h2:first-child {margin-top:0}
   #main .home-broad .tag-pills {margin-bottom:.6rem}
+  /* 标题统一墨绿短竖线装饰 */
+  #main .home-news h2::before, #main .home-side h2::before, #main .home-broad h2::before {
+    content:""; display:inline-block; width:4px; height:.95em; background:#2f5d50;
+    border-radius:2px; margin-right:10px; vertical-align:-0.08em;
+  }
+  [data-theme="dark"] #main .home-news h2::before,
+  [data-theme="dark"] #main .home-side h2::before,
+  [data-theme="dark"] #main .home-broad h2::before {background:#80b8a7}
   [data-theme="dark"] #main .hero-card, [data-theme="dark"] #main .pill {background:#202e32;border-color:#405455;color:#c9e7df}
   [data-theme="dark"] #main :is(.hero-links a,.hero-intro p a,.hero-zhname,.hero-motto,.side-note,.news-table .news-date,.news-sub) {color:#b0dbcd}
   [data-theme="dark"] #main .btn-hero.ghost {color:#b0dbcd!important;border-color:#80b8a7}
@@ -129,7 +140,7 @@ redirect_from:
 <h1 class="hero-name">Han (Rachel) Qiu <span class="hero-zhname"><ruby>邱<rt>Qiū</rt></ruby><ruby>涵<rt>Hán</rt></ruby></span></h1>
 <p>Welcome! I am a Ph.D. student in Public Administration at the <a href="https://www.spa.zju.edu.cn/">School of Public Affairs</a>, <a href="https://www.zju.edu.cn/">Zhejiang University</a>, where I am fortunate to be advised by <a href="https://mypage.zju.edu.cn/en/0022142">Professor Zhongsheng Wu</a>.</p>
 <p>I completed my M.A. in Public Administration at the <a href="https://spa.xmu.edu.cn/">School of Public Affairs</a>, <a href="https://www.xmu.edu.cn/">Xiamen University</a>, where I was fortunate to be guided by <a href="https://spa.xmu.edu.cn/info/1237/3095.htm">Professor Wenxuan Yu</a>.</p>
-<p>I hold a B.S. degree in Public Service &amp; Public Policy from <a href="https://www.asu.edu/">Arizona State University</a> (2022) and a B.A. degree in Public Administration from <a href="https://www.hainanu.edu.cn/">Hainan University</a> (2022), where my advisor was <a href="https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm">Professor Haiying Lin</a>.</p>
+<p>I earned dual bachelor's degrees in Public Service &amp; Public Policy from <a href="https://www.asu.edu/">Arizona State University</a> and Public Administration from <a href="https://www.hainanu.edu.cn/">Hainan University</a> in 2022, where I was advised by <a href="https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm">Professor Haiying Lin</a>.</p>
 <p>My research examines how institutional arrangements and organizational practices shape citizen participation and public service delivery. Drawing on behavioral public administration, I employ experimental and computational methods.</p>
 <p>I welcome opportunities for international research collaboration and academic exchange.</p>
 <div class="hero-actions">
@@ -140,33 +151,33 @@ redirect_from:
 </div>
 <div class="home-cols">
 <section class="home-news" markdown="1">
-<h2>🔥 Latest News</h2>
+<h2>Latest News</h2>
 
 <table class="news-table">
 <tr><td class="news-date">Dec 2026</td><td>Received the <strong>second prize</strong> in the AgentSociety Research Challenge at Tsinghua University.</td></tr>
 <tr><td class="news-date">Oct 2026</td><td>Presented my research at the <strong>AAPA Annual Conference</strong> in Singapore.</td></tr>
-<tr><td class="news-date">2026</td><td>New publication in <em>Asia Pacific Journal of Public Administration</em>. &gt;&gt; <a href="https://doi.org/10.1080/23276665.2026.2735397">DOI</a></td></tr>
-<tr><td class="news-date">Jul 2026</td><td>Presented research at the <strong>Chinese Sociological Association Annual Conference</strong> in Xi'an. &gt;&gt; <a href="{{ '/talks/2026-07-10-mobilization-entities' | absolute_url }}">Single vs. Multiple Agents</a> &gt;&gt; <a href="{{ '/talks/2026-07-10-mobilized-giving' | absolute_url }}">Mobilized Giving</a></td></tr>
+<tr><td class="news-date">2026</td><td>New publication in <em>Asia Pacific Journal of Public Administration</em>. · <a href="https://doi.org/10.1080/23276665.2026.2735397">DOI</a></td></tr>
+<tr><td class="news-date">Jul 2026</td><td>Presented research at the <strong>Chinese Sociological Association Annual Conference</strong> in Xi'an. · <a href="{{ '/talks/2026-07-10-mobilization-entities' | absolute_url }}">Single vs. Multiple Agents</a> · <a href="{{ '/talks/2026-07-10-mobilized-giving' | absolute_url }}">Mobilized Giving</a></td></tr>
 </table>
 
 <details markdown="1">
 <summary>Show more</summary>
 
 <table class="news-table">
-<tr><td class="news-date">Apr 2026</td><td>Presented at the IRSPM 2026 Conference in Perth, Australia. &gt;&gt; <a href="{{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }}">Conference Details</a></td></tr>
-<tr><td class="news-date">Dec 2024</td><td>Invited to review an AI &amp; Public Affairs education article; recognized as an <strong>"Excellent Reviewer"</strong>. &gt;&gt; <a href="https://www.webofscience.com/wos/author/record/LTM-0273-2024">View Details</a></td></tr>
-<tr><td class="news-date">Nov 2024</td><td>My research paper earns college acclaim! &gt;&gt; <a href="https://mp.weixin.qq.com/s/2TYL9l8GGay93hLLRQBzYw">Read More</a></td></tr>
-<tr><td class="news-date">May 2024</td><td>Attended the 20th Cross-Strait and Hong Kong-Macao Public Administration Academic Seminar at the Chinese University of Hong Kong. &gt;&gt; <a href="{{ '/talks/2024-05-09-just-transition' | absolute_url }}">Conference Details</a></td></tr>
-<tr><td class="news-date">Apr 2024</td><td>Participated in the International Conference on Comparative Public Policy at Tsinghua University, Beijing. &gt;&gt; <a href="{{ '/talks/2024-04-19-just-transition' | absolute_url }}">Conference Details</a></td></tr>
-<tr><td class="news-date">Dec 2023</td><td>Made my debut at the international academic conference at HKUST, featured in college broadcast! &gt;&gt; <a href="{{ '/talks/2023-12-01-agile-governance' | absolute_url }}">Conference Details</a> &gt;&gt; <a href="https://mp.weixin.qq.com/s/EuHTxNFZpdGGEOrvOj-RPg">Read More</a></td></tr>
-<tr><td class="news-date">Dec 2023</td><td>Shared my research insights at the college academic salon. &gt;&gt; <a href="https://mp.weixin.qq.com/s/dn-2_kHyLDbNC0hQ042xEw">Read More</a></td></tr>
-<tr><td class="news-date">May 2022</td><td>Graduated <strong>Summa Cum Laude</strong> — heartfelt thanks to my supporters! &gt;&gt; <a href="{{ '/news-2022.html' | absolute_url }}">View More</a></td></tr>
+<tr><td class="news-date">Apr 2026</td><td>Presented at the IRSPM 2026 Conference in Perth, Australia. · <a href="{{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }}">Conference Details</a></td></tr>
+<tr><td class="news-date">Dec 2024</td><td>Invited to review an AI &amp; Public Affairs education article; recognized as an <strong>"Excellent Reviewer"</strong>. · <a href="https://www.webofscience.com/wos/author/record/LTM-0273-2024">View Details</a></td></tr>
+<tr><td class="news-date">Nov 2024</td><td>My research paper earns college acclaim! · <a href="https://mp.weixin.qq.com/s/2TYL9l8GGay93hLLRQBzYw">Read More</a></td></tr>
+<tr><td class="news-date">May 2024</td><td>Attended the 20th Cross-Strait and Hong Kong-Macao Public Administration Academic Seminar at the Chinese University of Hong Kong. · <a href="{{ '/talks/2024-05-09-just-transition' | absolute_url }}">Conference Details</a></td></tr>
+<tr><td class="news-date">Apr 2024</td><td>Participated in the International Conference on Comparative Public Policy at Tsinghua University, Beijing. · <a href="{{ '/talks/2024-04-19-just-transition' | absolute_url }}">Conference Details</a></td></tr>
+<tr><td class="news-date">Dec 2023</td><td>Made my debut at the international academic conference at HKUST, featured in college broadcast! · <a href="{{ '/talks/2023-12-01-agile-governance' | absolute_url }}">Conference Details</a> · <a href="https://mp.weixin.qq.com/s/EuHTxNFZpdGGEOrvOj-RPg">Read More</a></td></tr>
+<tr><td class="news-date">Dec 2023</td><td>Shared my research insights at the college academic salon. · <a href="https://mp.weixin.qq.com/s/dn-2_kHyLDbNC0hQ042xEw">Read More</a></td></tr>
+<tr><td class="news-date">May 2022</td><td>Graduated <strong>Summa Cum Laude</strong> — heartfelt thanks to my supporters! · <a href="{{ '/news-2022.html' | absolute_url }}">View More</a></td></tr>
 </table>
 
 </details>
 </section>
 <aside class="home-side" markdown="1">
-<h2>🎯 Research Interests</h2>
+<h2>Research Interests</h2>
 <div class="tag-pills">
 <span class="pill">Public and Nonprofit Management</span>
 <span class="pill">Citizen Participation and Co-production</span>
@@ -176,7 +187,7 @@ redirect_from:
 </aside>
 </div>
 <section class="home-broad" markdown="1">
-<h2>🌿 Beyond Academia</h2>
+<h2>Beyond Academia</h2>
 <p class="side-note">A firm believer in the transformative power of public service, committed to making a real difference in the community.</p>
 <div class="home-broad-cols">
 <div>
@@ -230,13 +241,13 @@ redirect_from:
 </div>
 <div class="home-cols">
 <section class="home-news" markdown="1">
-<h2>🔥 最新动态</h2>
+<h2>最新动态</h2>
 
 <table class="news-table">
 <tr><td class="news-date">2026年12月</td><td>在清华大学主办的 AgentSociety Research Challenge 挑战赛中荣获<strong>二等奖</strong>。</td></tr>
 <tr><td class="news-date">2026年10月</td><td>在新加坡举办的<strong>亚洲公共行政学会（AAPA）年会</strong>上报告论文。</td></tr>
 <tr><td class="news-date">2026年</td><td>论文发表于 <em>Asia Pacific Journal of Public Administration</em>。&gt;&gt; <a href="https://doi.org/10.1080/23276665.2026.2735397">DOI</a></td></tr>
-<tr><td class="news-date">2026年7月</td><td>在<strong>中国社会学会年会</strong>（西安）报告公民动员与自愿捐赠研究。&gt;&gt; <a href="{{ '/zh/talks/2026-07-10-mobilization-entities' | absolute_url }}">单主体 vs. 多主体</a> &gt;&gt; <a href="{{ '/zh/talks/2026-07-10-mobilized-giving' | absolute_url }}">动员式捐赠与自愿捐赠</a></td></tr>
+<tr><td class="news-date">2026年7月</td><td>在<strong>中国社会学会年会</strong>（西安）报告公民动员与自愿捐赠研究。&gt;&gt; <a href="{{ '/zh/talks/2026-07-10-mobilization-entities' | absolute_url }}">单主体 vs. 多主体</a> · <a href="{{ '/zh/talks/2026-07-10-mobilized-giving' | absolute_url }}">动员式捐赠与自愿捐赠</a></td></tr>
 </table>
 
 <details markdown="1">
@@ -248,7 +259,7 @@ redirect_from:
 <tr><td class="news-date">2024年11月</td><td>我的研究论文获得学院表彰！&gt;&gt; <a href="https://mp.weixin.qq.com/s/2TYL9l8GGay93hLLRQBzYw">了解更多</a></td></tr>
 <tr><td class="news-date">2024年5月</td><td>参加在香港中文大学举办的第二十届海峡两岸及港澳公共管理学术研讨会。&gt;&gt; <a href="{{ '/talks/2024-05-09-just-transition' | absolute_url }}">会议详情</a></td></tr>
 <tr><td class="news-date">2024年4月</td><td>参加在北京清华大学举办的国际比较公共政策会议。&gt;&gt; <a href="{{ '/talks/2024-04-19-just-transition' | absolute_url }}">会议详情</a></td></tr>
-<tr><td class="news-date">2023年12月</td><td>在香港科技大学国际学术会议首秀，并登上学院播报！&gt;&gt; <a href="{{ '/talks/2023-12-01-agile-governance' | absolute_url }}">会议详情</a> &gt;&gt; <a href="https://mp.weixin.qq.com/s/EuHTxNFZpdGGEOrvOj-RPg">了解更多</a></td></tr>
+<tr><td class="news-date">2023年12月</td><td>在香港科技大学国际学术会议首秀，并登上学院播报！&gt;&gt; <a href="{{ '/talks/2023-12-01-agile-governance' | absolute_url }}">会议详情</a> · <a href="https://mp.weixin.qq.com/s/EuHTxNFZpdGGEOrvOj-RPg">了解更多</a></td></tr>
 <tr><td class="news-date">2023年12月</td><td>在学院学术沙龙分享我的研究心得。&gt;&gt; <a href="https://mp.weixin.qq.com/s/dn-2_kHyLDbNC0hQ042xEw">了解更多</a></td></tr>
 <tr><td class="news-date">2022年5月</td><td>以<strong>最优等荣誉</strong>毕业，衷心感谢一路支持我的人！&gt;&gt; <a href="{{ '/zh/news-2022.html' | absolute_url }}">查看更多</a></td></tr>
 </table>
@@ -256,7 +267,7 @@ redirect_from:
 </details>
 </section>
 <aside class="home-side" markdown="1">
-<h2>🎯 研究方向</h2>
+<h2>研究方向</h2>
 <div class="tag-pills">
 <span class="pill">公共与非营利组织管理</span>
 <span class="pill">公民参与与协同生产</span>
@@ -266,7 +277,7 @@ redirect_from:
 </aside>
 </div>
 <section class="home-broad" markdown="1">
-<h2>🌿 学术之外</h2>
+<h2>学术之外</h2>
 <p class="side-note">坚信公共服务的力量，希望为社群带来切实的改变。</p>
 <div class="home-broad-cols">
 <div>
@@ -320,33 +331,33 @@ redirect_from:
 </div>
 <div class="home-cols">
 <section class="home-news" markdown="1">
-<h2>🔥 최신 소식</h2>
+<h2>최신 소식</h2>
 
 <table class="news-table">
 <tr><td class="news-date">2026년 12월</td><td>칭화대학교(清华大学) 주최 AgentSociety Research Challenge에서 <strong>2등상</strong>을 수상했습니다.</td></tr>
 <tr><td class="news-date">2026년 10월</td><td>싱가포르에서 열린 <strong>AAPA 연례학술대회</strong>에서 연구를 발표했습니다.</td></tr>
-<tr><td class="news-date">2026년</td><td><em>Asia Pacific Journal of Public Administration</em>에 논문이 게재되었습니다. &gt;&gt; <a href="https://doi.org/10.1080/23276665.2026.2735397">DOI</a></td></tr>
-<tr><td class="news-date">2026년 7월</td><td>시안(西安)에서 열린 <strong>중국사회학회 연례학술대회</strong>에서 시민 동원과 자발적 기부 연구를 발표했습니다. &gt;&gt; <a href="{{ '/talks/2026-07-10-mobilization-entities' | absolute_url }}">단일 주체 대 다중 주체</a> &gt;&gt; <a href="{{ '/talks/2026-07-10-mobilized-giving' | absolute_url }}">동원된 기부와 자발적 기부</a></td></tr>
+<tr><td class="news-date">2026년</td><td><em>Asia Pacific Journal of Public Administration</em>에 논문이 게재되었습니다. · <a href="https://doi.org/10.1080/23276665.2026.2735397">DOI</a></td></tr>
+<tr><td class="news-date">2026년 7월</td><td>시안(西安)에서 열린 <strong>중국사회학회 연례학술대회</strong>에서 시민 동원과 자발적 기부 연구를 발표했습니다. · <a href="{{ '/talks/2026-07-10-mobilization-entities' | absolute_url }}">단일 주체 대 다중 주체</a> · <a href="{{ '/talks/2026-07-10-mobilized-giving' | absolute_url }}">동원된 기부와 자발적 기부</a></td></tr>
 </table>
 
 <details markdown="1">
 <summary>더 보기</summary>
 
 <table class="news-table">
-<tr><td class="news-date">2026년 4월</td><td>호주 퍼스에서 열린 IRSPM 2026 학술대회에서 발표했습니다. &gt;&gt; <a href="{{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }}">학술대회 상세</a></td></tr>
-<tr><td class="news-date">2024년 12월</td><td>AI·공공행정 교육 논문의 초청 심사위원을 맡아 <strong>「우수 심사위원」</strong>으로 선정되었습니다. &gt;&gt; <a href="https://www.webofscience.com/wos/author/record/LTM-0273-2024">상세 보기</a></td></tr>
-<tr><td class="news-date">2024년 11월</td><td>제 연구 논문이 단과대학의 찬사를 받았습니다! &gt;&gt; <a href="https://mp.weixin.qq.com/s/2TYL9l8GGay93hLLRQBzYw">자세히 보기</a></td></tr>
-<tr><td class="news-date">2024년 5월</td><td>홍콩 중문대학교(香港中文大学)에서 열린 제20회 해협양안 및 홍콩·마카오 공공행정 학술세미나에 참석했습니다. &gt;&gt; <a href="{{ '/talks/2024-05-09-just-transition' | absolute_url }}">학술대회 상세</a></td></tr>
-<tr><td class="news-date">2024년 4월</td><td>베이징 칭화대학교(清华大学)에서 열린 국제비교공공정책학회에 참여했습니다. &gt;&gt; <a href="{{ '/talks/2024-04-19-just-transition' | absolute_url }}">학술대회 상세</a></td></tr>
-<tr><td class="news-date">2023년 12월</td><td>홍콩과기대학교(香港科技大学) 국제학술대회에서 첫 발표를 진행하고 단과대학 방송에 소개되었습니다! &gt;&gt; <a href="{{ '/talks/2023-12-01-agile-governance' | absolute_url }}">학술대회 상세</a> &gt;&gt; <a href="https://mp.weixin.qq.com/s/EuHTxNFZpdGGEOrvOj-RPg">자세히 보기</a></td></tr>
-<tr><td class="news-date">2023년 12월</td><td>단과대학 학술 살롱에서 제 연구 통찰을 공유했습니다. &gt;&gt; <a href="https://mp.weixin.qq.com/s/dn-2_kHyLDbNC0hQ042xEw">자세히 보기</a></td></tr>
-<tr><td class="news-date">2022년 5월</td><td><strong>최우등(Summa Cum Laude)</strong> 성적으로 졸업하며 지지해 주신 분들께 감사드립니다! &gt;&gt; <a href="{{ '/news-2022.html' | absolute_url }}">더 보기</a></td></tr>
+<tr><td class="news-date">2026년 4월</td><td>호주 퍼스에서 열린 IRSPM 2026 학술대회에서 발표했습니다. · <a href="{{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }}">학술대회 상세</a></td></tr>
+<tr><td class="news-date">2024년 12월</td><td>AI·공공행정 교육 논문의 초청 심사위원을 맡아 <strong>「우수 심사위원」</strong>으로 선정되었습니다. · <a href="https://www.webofscience.com/wos/author/record/LTM-0273-2024">상세 보기</a></td></tr>
+<tr><td class="news-date">2024년 11월</td><td>제 연구 논문이 단과대학의 찬사를 받았습니다! · <a href="https://mp.weixin.qq.com/s/2TYL9l8GGay93hLLRQBzYw">자세히 보기</a></td></tr>
+<tr><td class="news-date">2024년 5월</td><td>홍콩 중문대학교(香港中文大学)에서 열린 제20회 해협양안 및 홍콩·마카오 공공행정 학술세미나에 참석했습니다. · <a href="{{ '/talks/2024-05-09-just-transition' | absolute_url }}">학술대회 상세</a></td></tr>
+<tr><td class="news-date">2024년 4월</td><td>베이징 칭화대학교(清华大学)에서 열린 국제비교공공정책학회에 참여했습니다. · <a href="{{ '/talks/2024-04-19-just-transition' | absolute_url }}">학술대회 상세</a></td></tr>
+<tr><td class="news-date">2023년 12월</td><td>홍콩과기대학교(香港科技大学) 국제학술대회에서 첫 발표를 진행하고 단과대학 방송에 소개되었습니다! · <a href="{{ '/talks/2023-12-01-agile-governance' | absolute_url }}">학술대회 상세</a> · <a href="https://mp.weixin.qq.com/s/EuHTxNFZpdGGEOrvOj-RPg">자세히 보기</a></td></tr>
+<tr><td class="news-date">2023년 12월</td><td>단과대학 학술 살롱에서 제 연구 통찰을 공유했습니다. · <a href="https://mp.weixin.qq.com/s/dn-2_kHyLDbNC0hQ042xEw">자세히 보기</a></td></tr>
+<tr><td class="news-date">2022년 5월</td><td><strong>최우등(Summa Cum Laude)</strong> 성적으로 졸업하며 지지해 주신 분들께 감사드립니다! · <a href="{{ '/news-2022.html' | absolute_url }}">더 보기</a></td></tr>
 </table>
 
 </details>
 </section>
 <aside class="home-side" markdown="1">
-<h2>🎯 연구 관심사</h2>
+<h2>연구 관심사</h2>
 <div class="tag-pills">
 <span class="pill">공공·비영리 조직 관리</span>
 <span class="pill">시민 참여와 협동생산</span>
@@ -356,7 +367,7 @@ redirect_from:
 </aside>
 </div>
 <section class="home-broad" markdown="1">
-<h2>🌿 연구 외 활동</h2>
+<h2>연구 외 활동</h2>
 <p class="side-note">공공 서비스가 지닌 변화의 힘을 믿으며, 지역사회에 실질적인 변화를 만들고자 합니다.</p>
 <div class="home-broad-cols">
 <div>
