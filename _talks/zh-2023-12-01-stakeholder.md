@@ -16,6 +16,7 @@ location: "中国香港"
 <h2>会议信息</h2>
 <p>《亚洲公共政策期刊》专刊作者工作坊（香港科技大学）相关报道。</p>
 <p><a href="https://mp.weixin.qq.com/s/EuHTxNFZpdGGEOrvOj-RPg">阅读更多 →</a></p>
+<p><a href="https://ipp.hkust.edu.hk/sites/default/files/Booklet_A4_231128%20%28002%29.pdf#page=12">会议手册（PDF ↗）</a></p>
 
 <details>
   <summary>展开感悟</summary>

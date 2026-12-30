@@ -16,6 +16,7 @@ location: "Hong Kong, China"
 <h2>Event Info</h2>
 <p>Coverage from the Journal of Asian Public Policy Special Issue Authors' Workshop at HKUST.</p>
 <p><a href="https://mp.weixin.qq.com/s/EuHTxNFZpdGGEOrvOj-RPg">Read More →</a></p>
+<p><a href="https://ipp.hkust.edu.hk/sites/default/files/Booklet_A4_231128%20%28002%29.pdf#page=14">Conference Booklet (PDF ↗)</a></p>
 
 <details>
   <summary>Personal Insights</summary>
