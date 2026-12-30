@@ -12,6 +12,9 @@ author: '邱涵，李济京*'
 author_me: '邱涵'
 viewpaperurl: 'https://doi.org/10.1080/23276665.2026.2735397'
 paperurl: "https://qiuhan-star.github.io/hanrachelqiu.github.io/files/APJPA_2026_Accountability_Transparency.pdf"
+videoabstracturl: 'https://www.youtube.com/watch?v=ZVhQpcfkDjs'
+featureurl: 'https://mp.weixin.qq.com/s/ww18z4wXC3nY7U5bkgnHEQ'
+interviewurl: 'https://mp.weixin.qq.com/s/Tt3zfcDjRz1eHYZljkDSFA'
 citation: 'Qiu, Han, and Jekyung Lee*. 2026. Vertical and Horizontal Accountability: Determinants of Government Transparency in China. *Asia Pacific Journal of Public Administration*, 1–24. https://doi.org/10.1080/23276665.2026.2735397'
 ---
 <div style="display: flex;">
