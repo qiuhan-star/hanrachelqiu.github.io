@@ -50,6 +50,8 @@ redirect_from:
   #main .hero-card .hero-motto {font-size:15px;margin:20px 0 0}
   #main .hero-intro .hero-name {font:600 clamp(32px,3.5vw,46px)/1.2 Georgia,serif;margin:0 0 20px}
   #main .hero-zhname {font-size:.65em;white-space:nowrap}
+  .hero-zhname ruby rt {font-size:.8em;font-weight:500}
+  .hero-zhname ruby + ruby {margin-left:2px}
   #main .hero-intro p {font-size:17px;line-height:1.6;margin:0 0 14px}
   #main .hero-actions {margin:20px 0 0}
   #main .hero-actions a {font-size:16px}
@@ -82,7 +84,7 @@ redirect_from:
 <p class="hero-motto">"Dare to Dream, <br>Fearless in Adversity, <br>Embrace Passion."</p>
 </aside>
 <div class="hero-intro">
-<h1 class="hero-name">Han (Rachel) Qiu <span class="hero-zhname">邱涵</span></h1>
+<h1 class="hero-name">Han (Rachel) Qiu <span class="hero-zhname"><ruby>邱<rt>Qiū</rt></ruby><ruby>涵<rt>Hán</rt></ruby></span></h1>
 <p>Welcome! I am a Ph.D. student in Public Administration at the <a href="https://www.spa.zju.edu.cn/">School of Public Affairs</a>, <a href="https://www.zju.edu.cn/">Zhejiang University</a>, where I am fortunate to be advised by <a href="https://mypage.zju.edu.cn/en/0022142">Professor Zhongsheng Wu</a>.</p>
 <p>I completed my M.A. in Public Administration at the <a href="https://spa.xmu.edu.cn/">School of Public Affairs</a>, <a href="https://www.xmu.edu.cn/">Xiamen University</a>, where I was fortunate to be guided by <a href="https://spa.xmu.edu.cn/info/1237/3095.htm">Professor Wenxuan Yu</a>.</p>
 <p>I hold a B.S. degree in Public Service &amp; Public Policy from <a href="https://www.asu.edu/">Arizona State University</a> (2022) and a B.A. degree in Public Administration from <a href="https://www.hainanu.edu.cn/">Hainan University</a> (2022), where my advisor was <a href="https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm">Professor Haiying Lin</a>.</p>
