@@ -20,7 +20,7 @@ redirect_from:
     padding: 11px 20px; border-radius: 8px;
     font-weight: 600; font-size: 15px;
   }
-  .cv-btn:hover, .cv-btn:focus { background: #3f5fc0; color: #fff !important; text-decoration: none !important; opacity: 1; }
+  .cv-btn:hover, .cv-btn:focus { background: #254a40; color: #fff !important; text-decoration: none !important; opacity: 1; }
   .cv-dl { color: var(--text-secondary, #888); font-size: .85rem; }
   .cv-preview-head { margin: 2rem 0 .8rem 0; font-size: 1.15rem; }
   .cv-frame-wrap { border: 1px solid var(--border-subtle, #e2e8f0); border-radius: 10px; overflow: hidden; background: var(--bg-raised, #fff); }
@@ -38,7 +38,7 @@ redirect_from:
 </style>
 
 <div class="cv-hero">
-  <p class="cv-sub"><span data-lang="en">Han (Rachel) Qiu · Ph.D. Student in Public Administration · Zhejiang University</span><span data-lang="zh">邱涵 · 浙江大学公共管理专业博士研究生</span><span data-lang="ko">한치우 · 저장대학교 공공관리학 박사과정</span></p>
+  <p class="cv-sub"><span data-lang="en">Han (Rachel) Qiu · Ph.D. Candidate in Public Administration · Zhejiang University</span><span data-lang="zh">邱涵 · 浙江大学公共管理专业博士研究生</span><span data-lang="ko">한치우 · 저장대학교 공공관리학 박사과정</span></p>
   <div class="cv-actions">
     <a class="cv-btn" href="{{ '/files/CV_HanQiu.pdf' | absolute_url }}" target="_blank" rel="noopener"><span data-lang="en">📄 Download Full CV (PDF)</span><span data-lang="zh">📄 下载完整简历（PDF）</span><span data-lang="ko">📄 전체 이력서 다운로드 (PDF)</span></a>
     <span class="cv-dl" id="cv-dl"><span data-lang="en" class="dl-en">↓ 0 downloads</span><span data-lang="zh" class="dl-zh">↓ 下载 0 次</span><span data-lang="ko" class="dl-ko">↓ 다운로드 0회</span></span>
