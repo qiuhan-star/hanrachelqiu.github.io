@@ -158,13 +158,13 @@ redirect_from:
 <tr><td class="news-date">Oct 2026</td><td>Presented my research at the <strong>AAPA Annual Conference</strong> in Singapore.</td></tr>
 <tr><td class="news-date">2026</td><td>New publication in <em>Asia Pacific Journal of Public Administration</em>. · <a href="https://doi.org/10.1080/23276665.2026.2735397">DOI</a></td></tr>
 <tr><td class="news-date">Jul 2026</td><td>Presented research at the <strong>Chinese Sociological Association Annual Conference</strong> in Xi'an. · <a href="{{ '/talks/2026-07-10-mobilization-entities' | absolute_url }}">Single vs. Multiple Agents</a> · <a href="{{ '/talks/2026-07-10-mobilized-giving' | absolute_url }}">Mobilized Giving</a></td></tr>
+<tr><td class="news-date">Apr 2026</td><td>Presented at the <strong>IRSPM 2026 Conference</strong> in Perth, Australia. · <a href="{{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }}">Conference Details</a></td></tr>
 </table>
 
 <details markdown="1">
 <summary>Show more</summary>
 
 <table class="news-table">
-<tr><td class="news-date">Apr 2026</td><td>Presented at the IRSPM 2026 Conference in Perth, Australia. · <a href="{{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }}">Conference Details</a></td></tr>
 <tr><td class="news-date">Dec 2024</td><td>Invited to review an AI &amp; Public Affairs education article; recognized as an <strong>"Excellent Reviewer"</strong>. · <a href="https://www.webofscience.com/wos/author/record/LTM-0273-2024">View Details</a></td></tr>
 <tr><td class="news-date">Nov 2024</td><td>My research paper earns college acclaim! · <a href="https://mp.weixin.qq.com/s/2TYL9l8GGay93hLLRQBzYw">Read More</a></td></tr>
 <tr><td class="news-date">May 2024</td><td>Attended the 20th Cross-Strait and Hong Kong-Macao Public Administration Academic Seminar at the Chinese University of Hong Kong. · <a href="{{ '/talks/2024-05-09-just-transition' | absolute_url }}">Conference Details</a></td></tr>
@@ -248,13 +248,13 @@ redirect_from:
 <tr><td class="news-date">2026年10月</td><td>在新加坡举办的<strong>亚洲公共行政学会（AAPA）年会</strong>上报告论文。</td></tr>
 <tr><td class="news-date">2026年</td><td>论文发表于 <em>Asia Pacific Journal of Public Administration</em>。&gt;&gt; <a href="https://doi.org/10.1080/23276665.2026.2735397">DOI</a></td></tr>
 <tr><td class="news-date">2026年7月</td><td>在<strong>中国社会学会年会</strong>（西安）报告公民动员与自愿捐赠研究。&gt;&gt; <a href="{{ '/zh/talks/2026-07-10-mobilization-entities' | absolute_url }}">单主体 vs. 多主体</a> · <a href="{{ '/zh/talks/2026-07-10-mobilized-giving' | absolute_url }}">动员式捐赠与自愿捐赠</a></td></tr>
+<tr><td class="news-date">2026年4月</td><td>赴澳大利亚珀斯参加 <strong>IRSPM 2026 会议</strong>。&gt;&gt; <a href="{{ '/zh/talks/2026-04-08-irspm-coproduction' | absolute_url }}">会议详情</a></td></tr>
 </table>
 
 <details markdown="1">
 <summary>显示更多</summary>
 
 <table class="news-table">
-<tr><td class="news-date">2026年4月</td><td>赴澳大利亚珀斯参加 IRSPM 2026 会议。&gt;&gt; <a href="{{ '/zh/talks/2026-04-08-irspm-coproduction' | absolute_url }}">会议详情</a></td></tr>
 <tr><td class="news-date">2024年12月</td><td>受邀担任 AI 与公共事务教育类文章审稿人，获评<strong>「优秀审稿人」</strong>。&gt;&gt; <a href="https://www.webofscience.com/wos/author/record/LTM-0273-2024">查看详情</a></td></tr>
 <tr><td class="news-date">2024年11月</td><td>我的研究论文获得学院表彰！&gt;&gt; <a href="https://mp.weixin.qq.com/s/2TYL9l8GGay93hLLRQBzYw">了解更多</a></td></tr>
 <tr><td class="news-date">2024年5月</td><td>参加在香港中文大学举办的第二十届海峡两岸及港澳公共管理学术研讨会。&gt;&gt; <a href="{{ '/talks/2024-05-09-just-transition' | absolute_url }}">会议详情</a></td></tr>
@@ -338,13 +338,13 @@ redirect_from:
 <tr><td class="news-date">2026년 10월</td><td>싱가포르에서 열린 <strong>AAPA 연례학술대회</strong>에서 연구를 발표했습니다.</td></tr>
 <tr><td class="news-date">2026년</td><td><em>Asia Pacific Journal of Public Administration</em>에 논문이 게재되었습니다. · <a href="https://doi.org/10.1080/23276665.2026.2735397">DOI</a></td></tr>
 <tr><td class="news-date">2026년 7월</td><td>시안(西安)에서 열린 <strong>중국사회학회 연례학술대회</strong>에서 시민 동원과 자발적 기부 연구를 발표했습니다. · <a href="{{ '/talks/2026-07-10-mobilization-entities' | absolute_url }}">단일 주체 대 다중 주체</a> · <a href="{{ '/talks/2026-07-10-mobilized-giving' | absolute_url }}">동원된 기부와 자발적 기부</a></td></tr>
+<tr><td class="news-date">2026년 4월</td><td>호주 퍼스에서 열린 <strong>IRSPM 2026 학술대회</strong>에서 발표했습니다. · <a href="{{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }}">학술대회 상세</a></td></tr>
 </table>
 
 <details markdown="1">
 <summary>더 보기</summary>
 
 <table class="news-table">
-<tr><td class="news-date">2026년 4월</td><td>호주 퍼스에서 열린 IRSPM 2026 학술대회에서 발표했습니다. · <a href="{{ '/talks/2026-04-08-irspm-coproduction' | absolute_url }}">학술대회 상세</a></td></tr>
 <tr><td class="news-date">2024년 12월</td><td>AI·공공행정 교육 논문의 초청 심사위원을 맡아 <strong>「우수 심사위원」</strong>으로 선정되었습니다. · <a href="https://www.webofscience.com/wos/author/record/LTM-0273-2024">상세 보기</a></td></tr>
 <tr><td class="news-date">2024년 11월</td><td>제 연구 논문이 단과대학의 찬사를 받았습니다! · <a href="https://mp.weixin.qq.com/s/2TYL9l8GGay93hLLRQBzYw">자세히 보기</a></td></tr>
 <tr><td class="news-date">2024년 5월</td><td>홍콩 중문대학교(香港中文大学)에서 열린 제20회 해협양안 및 홍콩·마카오 공공행정 학술세미나에 참석했습니다. · <a href="{{ '/talks/2024-05-09-just-transition' | absolute_url }}">학술대회 상세</a></td></tr>
