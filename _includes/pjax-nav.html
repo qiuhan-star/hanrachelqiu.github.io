@@ -1,4 +1,4 @@
-{% comment %} PJAX 站内翻页：只换 #main 正文、保留 .sidebar，避免侧栏重复渲染。本文件只用 /* */ 注释，避免 compress 布局压缩时 // 与下一行合并出错。 {% endcomment %}
+{% comment %} PJAX 站内翻页：只换 #main 正文、同步侧栏和导航，避免侧栏重复渲染。本文件只用 /* */ 注释，避免 compress 布局压缩时 // 与下一行合并出错。 {% endcomment %}
 <script>
 (function () {
   /* 仅对支持 history API 与 DOMParser 的浏览器启用；不支持则退回普通翻页 */
@@ -77,23 +77,40 @@
     } catch (e) {}
   }
 
-  /* 把新文档的 #main 换入：保留现有 .sidebar，不重建，只替换其余正文 */
+  /* 把新文档的 #main 换入：仅复用相同的侧栏 */
   function swapMain(newDoc, url) {
     var newMain = newDoc.querySelector(MAIN);
     var oldMain = document.querySelector(MAIN);
     if (!newMain || !oldMain) return false;
 
-    var liveSidebar = oldMain.querySelector(SIDEBAR); /* 关键：保留现存侧栏节点，避免其脱离文档被浏览器重载 */
+    var liveSidebar = oldMain.querySelector(SIDEBAR);
     var newSidebar = newMain.querySelector(SIDEBAR);
-    if (newSidebar && newSidebar.parentNode) newSidebar.parentNode.removeChild(newSidebar);
-
-    /* 只移除正文子节点，绝不 detach 侧栏，避免侧栏因脱离文档被某些浏览器重载 */
-    var kids = Array.prototype.slice.call(oldMain.childNodes);
-    kids.forEach(function (k) {
-      if (k !== liveSidebar && k.parentNode === oldMain) oldMain.removeChild(k);
+    var keep = liveSidebar && newSidebar && liveSidebar.isEqualNode(newSidebar) ? liveSidebar : null;
+    if (keep) newSidebar.remove();
+    Array.prototype.slice.call(oldMain.childNodes).forEach(function(k) {
+      if (k !== keep) oldMain.removeChild(k);
     });
     while (newMain.firstChild) oldMain.appendChild(newMain.firstChild);
-
+    var selector = '.masthead a[href]';
+    /* 用 pathname 比对当前页（主机无关，本地/线上/绝对相对链接都一致），而非原始 href 字符串 */
+    var current = newDoc.querySelector('.masthead a[aria-current="page"]');
+    var targetPath = null;
+    if (current && current.href) {
+      try { targetPath = new URL(current.href).pathname; } catch (e) { targetPath = null; }
+    }
+    document.querySelectorAll(selector).forEach(function(a) {
+      if (a.closest('.masthead__menu-item--lg')) return;
+      var match = !!targetPath && a.pathname === targetPath;
+      a.classList.toggle('active', match);
+      if (match) a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
+    var more = document.querySelector('.nav-more-btn');
+    if (more) more.classList.toggle('active', !!document.querySelector('.nav-more-menu a.active'));
+    if (document.activeElement && document.activeElement.closest('.masthead a')) {
+      oldMain.setAttribute('tabindex','-1');
+      oldMain.focus({preventScroll:true});
+    }
     rerunScripts(oldMain);
 
     /* 翻页后重新应用当前语言：pjax 只换 #main，<html data-lang> 沿用上一页（默认值由
@@ -137,7 +154,7 @@
       .catch(function () { window.location.href = url; }); /* 失败 → 整页兜底 */
   });
 
-  /* 前进/后退：同样只换内容，保持侧栏 */
+  /* 前进/后退：同样只换内容，同步侧栏 */
   window.addEventListener('popstate', function () {
     fetch(location.href, { credentials: 'same-origin' })
       .then(function (r) { if (!r.ok) throw new Error('http'); return r.text(); })
@@ -149,3 +166,8 @@
   });
 })();
 </script>
+
+<style>
+.masthead .nav-more-btn.active {color:var(--accent,#246355);box-shadow:inset 0 -2px currentColor}
+#main[tabindex="-1"]:focus {outline:none}
+</style>
