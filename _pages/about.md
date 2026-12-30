@@ -75,7 +75,7 @@ redirect_from:
 <div data-lang="en" markdown="1">
 <div class="home-hero">
 <aside class="hero-card">
-<img class="hero-photo" src="{{ '/images/ID-photo.PNG' | relative_url }}" alt="Han (Rachel) Qiu">
+<img class="hero-photo" src="{{ '/images/ID-photo.PNG' | absolute_url }}" alt="Han (Rachel) Qiu">
 <div class="hero-links">
 <a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
 <a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCiD</a>
@@ -91,8 +91,8 @@ redirect_from:
 <p>My research focuses on public and nonprofit management, citizen participation and collaborative governance, and government accountability and digital governance. I am particularly interested in how institutional arrangements, organizational practices, and policy interventions shape citizen engagement and public service delivery.</p>
 <p>My work draws on behavioral public administration, survey and field experiments, and quantitative and computational methods. I welcome opportunities for international research collaboration and academic exchange.</p>
 <div class="hero-actions">
-<a class="btn-hero" href="{{ '/cv/' | relative_url }}">📄 View CV</a>
-<a class="btn-hero ghost" href="{{ '/experience/' | relative_url }}">Explore Research →</a>
+<a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 View CV</a>
+<a class="btn-hero ghost" href="{{ '/experience/' | absolute_url }}">Explore Research →</a>
 </div>
 </div>
 </div>
@@ -157,7 +157,7 @@ redirect_from:
 <div data-lang="zh" markdown="1">
 <div class="home-hero">
 <aside class="hero-card">
-<img class="hero-photo" src="{{ '/images/ID-photo.PNG' | relative_url }}" alt="邱涵 Han (Rachel) Qiu">
+<img class="hero-photo" src="{{ '/images/ID-photo.PNG' | absolute_url }}" alt="邱涵 Han (Rachel) Qiu">
 <div class="hero-links">
 <a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
 <a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCiD</a>
@@ -173,8 +173,8 @@ redirect_from:
 <p>我的研究聚焦公共与非营利组织管理、公民参与与协同治理、政府问责与数字治理。我尤其关注制度安排、组织实践与政策干预如何塑造公民参与和公共服务供给。</p>
 <p>我的研究路径结合了行为公共管理学、调查与田野实验，以及定量与计算方法。欢迎国际研究合作与学术交流的机会。</p>
 <div class="hero-actions">
-<a class="btn-hero" href="{{ '/cv/' | relative_url }}">📄 查看简历</a>
-<a class="btn-hero ghost" href="{{ '/experience/' | relative_url }}">了解研究 →</a>
+<a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 查看简历</a>
+<a class="btn-hero ghost" href="{{ '/experience/' | absolute_url }}">了解研究 →</a>
 </div>
 </div>
 </div>
@@ -239,7 +239,7 @@ redirect_from:
 <div data-lang="ko" markdown="1">
 <div class="home-hero">
 <aside class="hero-card">
-<img class="hero-photo" src="{{ '/images/ID-photo.PNG' | relative_url }}" alt="한치우 Han (Rachel) Qiu">
+<img class="hero-photo" src="{{ '/images/ID-photo.PNG' | absolute_url }}" alt="한치우 Han (Rachel) Qiu">
 <div class="hero-links">
 <a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
 <a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCiD</a>
@@ -255,8 +255,8 @@ redirect_from:
 <p>제 연구는 공공 및 비영리 조직 관리, 시민 참여와 협력 거버넌스, 정부 책무성과 디지털 거버넌스에 초점을 두고 있습니다. 특히 제도적 설계, 조직 관행, 정책 개입이 시민 참여와 공공서비스 제공에 어떤 영향을 미치는지에 큰 관심을 가지고 있습니다.</p>
 <p>저의 연구는 행동 공공행정학, 설문 및 현장 실험, 그리고 정량적·계산적 방법론을 기반으로 합니다. 국제 연구 협력과 학술 교류의 기회를 언제든 환영합니다.</p>
 <div class="hero-actions">
-<a class="btn-hero" href="{{ '/cv/' | relative_url }}">📄 이력서 보기</a>
-<a class="btn-hero ghost" href="{{ '/experience/' | relative_url }}">연구 알아보기 →</a>
+<a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 이력서 보기</a>
+<a class="btn-hero ghost" href="{{ '/experience/' | absolute_url }}">연구 알아보기 →</a>
 </div>
 </div>
 </div>
