@@ -193,8 +193,7 @@ redirect_from:
 <p class="news-sub">Languages I'm Learning</p>
 <div class="tag-pills">
 <span class="pill alt">🇩🇪 German</span>
-<span class="pill alt">🇰🇷 Korean</span>
-<span class="pill alt">🇯🇵 Japanese</span>
+<span class="pill alt">🇧🇷 Portuguese (Brazil)</span>
 </div>
 </div>
 </div>
@@ -284,8 +283,7 @@ redirect_from:
 <p class="news-sub">正在学的语言</p>
 <div class="tag-pills">
 <span class="pill alt">🇩🇪 德语</span>
-<span class="pill alt">🇰🇷 韩语</span>
-<span class="pill alt">🇯🇵 日语</span>
+<span class="pill alt">🇧🇷 葡萄牙语（巴西）</span>
 </div>
 </div>
 </div>
@@ -375,8 +373,7 @@ redirect_from:
 <p class="news-sub">배우고 있는 언어</p>
 <div class="tag-pills">
 <span class="pill alt">🇩🇪 독일어</span>
-<span class="pill alt">🇰🇷 한국어</span>
-<span class="pill alt">🇯🇵 일본어</span>
+<span class="pill alt">🇧🇷 브라질 포르투갈어</span>
 </div>
 </div>
 </div>
