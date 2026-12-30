@@ -37,10 +37,13 @@ redirect_from:
   .news-table .news-date{white-space:nowrap;width:84px;color:#6b6b5f;font-weight:600;padding-right:14px}
   .news-table a{font-weight:600}
   .news-sub{margin:1.1rem 0 0;font-size:.92rem;color:#6b6b5f;font-weight:600;letter-spacing:.03em}
+  .home-broad{margin:0}
+  .home-broad-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}
   @media(max-width:860px){
   .home-hero,.home-cols{grid-template-columns:1fr}
   .hero-card{max-width:320px;margin:0 auto}
   .home-side{border-top:1px solid #e8e4dc;padding-top:1.5rem}
+  .home-broad-cols{grid-template-columns:1fr;gap:0}
   }
   /* This sheet is included by the home page only. */
   #main > article.page {
@@ -49,8 +52,8 @@ redirect_from:
   }
   #main .page__inner-wrap > header .page__title {display:none}
   #main .home-hero {grid-template-columns:clamp(246px,24%,280px) minmax(0,1fr);gap:clamp(28px,4vw,56px)}
-  #main .home-hero, #main .home-cols {overflow-wrap:anywhere}
-  #main .home-hero > *, #main .home-cols > * {min-width:0}
+  #main .home-hero, #main .home-cols, #main .home-broad {overflow-wrap:anywhere}
+  #main .home-hero > *, #main .home-cols > *, #main .home-broad > * {min-width:0}
   #main .hero-card {width:100%;box-sizing:border-box;padding:24px 12px}
   #main .hero-card .hero-photo {width:156px;height:156px;margin:0 auto 18px;padding:0}
   #main .hero-links {font-size:14px;gap:10px}
@@ -66,9 +69,14 @@ redirect_from:
   #main .hero-actions a {font-size:16px}
   #main .home-cols {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
   #main .home-cols h2:first-child {margin-top:0}
+  /* 第二行：Beyond Academia 通栏，兴趣/语言两栏横排 */
+  #main .home-broad {border-top:1px solid rgba(115,136,126,.28);padding-top:1.7rem;margin-top:.4rem}
+  #main .home-broad h2:first-child {margin-top:0}
+  #main .home-broad .tag-pills {margin-bottom:.6rem}
   [data-theme="dark"] #main .hero-card, [data-theme="dark"] #main .pill {background:#202e32;border-color:#405455;color:#c9e7df}
   [data-theme="dark"] #main :is(.hero-links a,.hero-intro p a,.hero-zhname,.hero-motto,.side-note,.news-table .news-date,.news-sub) {color:#b0dbcd}
   [data-theme="dark"] #main .btn-hero.ghost {color:#b0dbcd!important;border-color:#80b8a7}
+  [data-theme="dark"] #main .home-broad {border-color:#405455}
   @media(max-width:860px){
     #main .home-hero,#main .home-cols {grid-template-columns:minmax(0,1fr);gap:24px}
     #main .hero-card {max-width:540px;padding:12px;display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;align-items:center}
@@ -79,6 +87,27 @@ redirect_from:
     #main .hero-intro p {font-size:16px}
     #main .hero-actions a {padding:10px 12px;font-size:14px}
   }
+  /* Align the entire list under the portrait, with one column for icons. */
+  #main .hero-card .hero-links {
+    width: 170px; max-width: 100%; margin: 0 auto;
+    text-align: left; gap: 2px; align-items: stretch;
+  }
+  #main .hero-card .hero-links a {
+    display: grid; grid-template-columns: 20px minmax(0,1fr);
+    align-items: center; column-gap: 10px;
+    font-size: 15px; line-height: 1.35; padding: 5px 0;
+    text-align: left;
+  }
+  #main .hero-links a i {width:20px;text-align:center;font-size:16px}
+  #main .hero-card .hero-motto {
+    border-top:1px solid rgba(115,136,126,.28);
+    padding-top:14px; margin:14px auto 0; max-width:190px;
+    text-align:center;font-size:14px;
+  }
+  @media(max-width:860px){
+    #main .hero-card .hero-links a {font-size:14px;column-gap:6px}
+    #main .hero-card .hero-motto {max-width:none;margin:0;width:100%;padding-top:10px}
+  }
 </style>
 
 <div data-lang="en" markdown="1">
@@ -86,7 +115,7 @@ redirect_from:
 <aside class="hero-card">
 <img class="hero-photo" src="{{ '/images/ID-photo.PNG' | absolute_url }}" alt="Han (Rachel) Qiu">
 <div class="hero-links">
-<a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
+<a href="mailto:rachel.hanqiu@gmail.com" title="rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> Email</a>
 <a href="https://scholar.google.com/citations?hl=en&amp;user=c5QcFs4AAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i> Google Scholar</a>
 <a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCID</a>
 <a href="https://www.researchgate.net/profile/Han-Qiu-20" target="_blank" rel="noopener"><i class="ai ai-researchgate"></i> ResearchGate</a>
@@ -144,8 +173,13 @@ redirect_from:
 <span class="pill">Volunteer Management and Retention</span>
 <span class="pill">Government Transparency and Accountability</span>
 </div>
+</aside>
+</div>
+<section class="home-broad" markdown="1">
 <h2>🌿 Beyond Academia</h2>
 <p class="side-note">A firm believer in the transformative power of public service, committed to making a real difference in the community.</p>
+<div class="home-broad-cols">
+<div>
 <p class="news-sub">Interests</p>
 <div class="tag-pills">
 <span class="pill alt">💃 Latin Dance</span>
@@ -154,14 +188,17 @@ redirect_from:
 <span class="pill alt">📷 Photography</span>
 <span class="pill alt">✏️ Sketching</span>
 </div>
+</div>
+<div>
 <p class="news-sub">Languages I'm Learning</p>
 <div class="tag-pills">
 <span class="pill alt">🇩🇪 German</span>
 <span class="pill alt">🇰🇷 Korean</span>
 <span class="pill alt">🇯🇵 Japanese</span>
 </div>
-</aside>
 </div>
+</div>
+</section>
 </div>
 
 <div data-lang="zh" markdown="1">
@@ -169,7 +206,7 @@ redirect_from:
 <aside class="hero-card">
 <img class="hero-photo" src="{{ '/images/ID-photo.PNG' | absolute_url }}" alt="邱涵 Han (Rachel) Qiu">
 <div class="hero-links">
-<a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
+<a href="mailto:rachel.hanqiu@gmail.com" title="rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> 电子邮箱</a>
 <a href="https://scholar.google.com/citations?hl=en&amp;user=c5QcFs4AAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i> Google Scholar</a>
 <a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCID</a>
 <a href="https://www.researchgate.net/profile/Han-Qiu-20" target="_blank" rel="noopener"><i class="ai ai-researchgate"></i> ResearchGate</a>
@@ -227,8 +264,13 @@ redirect_from:
 <span class="pill">志愿者管理与留存</span>
 <span class="pill">政府透明与问责</span>
 </div>
+</aside>
+</div>
+<section class="home-broad" markdown="1">
 <h2>🌿 学术之外</h2>
 <p class="side-note">坚信公共服务的力量，希望为社群带来切实的改变。</p>
+<div class="home-broad-cols">
+<div>
 <p class="news-sub">兴趣爱好</p>
 <div class="tag-pills">
 <span class="pill alt">💃 拉丁舞</span>
@@ -237,14 +279,17 @@ redirect_from:
 <span class="pill alt">📷 摄影</span>
 <span class="pill alt">✏️ 速写</span>
 </div>
+</div>
+<div>
 <p class="news-sub">正在学的语言</p>
 <div class="tag-pills">
 <span class="pill alt">🇩🇪 德语</span>
 <span class="pill alt">🇰🇷 韩语</span>
 <span class="pill alt">🇯🇵 日语</span>
 </div>
-</aside>
 </div>
+</div>
+</section>
 </div>
 
 <div data-lang="ko" markdown="1">
@@ -252,7 +297,7 @@ redirect_from:
 <aside class="hero-card">
 <img class="hero-photo" src="{{ '/images/ID-photo.PNG' | absolute_url }}" alt="한치우 Han (Rachel) Qiu">
 <div class="hero-links">
-<a href="mailto:rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> rachel.hanqiu@gmail.com</a>
+<a href="mailto:rachel.hanqiu@gmail.com" title="rachel.hanqiu@gmail.com"><i class="fas fa-envelope"></i> 이메일</a>
 <a href="https://scholar.google.com/citations?hl=en&amp;user=c5QcFs4AAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i> Google Scholar</a>
 <a href="https://orcid.org/0009-0005-3691-6226" target="_blank" rel="noopener"><i class="fab fa-orcid"></i> ORCID</a>
 <a href="https://www.researchgate.net/profile/Han-Qiu-20" target="_blank" rel="noopener"><i class="ai ai-researchgate"></i> ResearchGate</a>
@@ -310,8 +355,13 @@ redirect_from:
 <span class="pill">자원봉사자 관리와 유지</span>
 <span class="pill">정부 투명성과 책무성</span>
 </div>
+</aside>
+</div>
+<section class="home-broad" markdown="1">
 <h2>🌿 연구 외 활동</h2>
 <p class="side-note">공공 서비스가 지닌 변화의 힘을 믿으며, 지역사회에 실질적인 변화를 만들고자 합니다.</p>
+<div class="home-broad-cols">
+<div>
 <p class="news-sub">취미</p>
 <div class="tag-pills">
 <span class="pill alt">💃 라틴 댄스</span>
@@ -320,12 +370,15 @@ redirect_from:
 <span class="pill alt">📷 사진</span>
 <span class="pill alt">✏️ 스케치</span>
 </div>
+</div>
+<div>
 <p class="news-sub">배우고 있는 언어</p>
 <div class="tag-pills">
 <span class="pill alt">🇩🇪 독일어</span>
 <span class="pill alt">🇰🇷 한국어</span>
 <span class="pill alt">🇯🇵 일본어</span>
 </div>
-</aside>
 </div>
+</div>
+</section>
 </div>
