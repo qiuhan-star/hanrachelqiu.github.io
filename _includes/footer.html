@@ -128,7 +128,7 @@
     <div class="footer-center page__footer-copyright">
       <div>© {{ site.time | date: "%Y" }} <span class="heart"> </span> Han (Rachel) Qiu.</div>
       <div><span data-lang="en">Last updated</span><span data-lang="zh">最近更新</span><span data-lang="ko">마지막 업데이트</span> {{ site.time | date: "%Y-%m-%d" }}.</div>
-      Site online for &nbsp;<span id="days">0</span>&nbsp;Days, <span id="hours">0</span>&nbsp;Hrs, <span id="minutes">0</span>&nbsp;Min, <span id="seconds">0</span>&nbsp;Sec
+      <div><span data-lang="en">Site online for</span><span data-lang="zh">网站已运行</span><span data-lang="ko">사이트 운영</span>&nbsp;<span id="days">0</span>&nbsp;<span data-lang="en">days</span><span data-lang="zh">天</span><span data-lang="ko">일</span> · <span data-lang="en">since 2024-12-20</span><span data-lang="zh">自 2024-12-20 起</span><span data-lang="ko">2024-12-20부터</span></div>
     </div>
     <div class="footer-right runtime">
       VISITOR COUNT <span id="busuanzi_value_site_uv">-</span><br>
@@ -146,21 +146,9 @@
 
 <script>
 function updateUptime() {
-  var startTime = new Date('2024-12-20T00:00:00Z').getTime(); /* var startTime = new Date('2024-12-13T00:00:00Z').getTime(); */
-  var currentTime = new Date().getTime();
-  var timeDiff = currentTime - startTime;
-  var days = Math.floor(timeDiff / (1000 * 60 * 60 * 24));
-  var hours = Math.floor((timeDiff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-  var minutes = Math.floor((timeDiff % (1000 * 60 * 60)) / (1000 * 60));
-  var seconds = Math.floor((timeDiff % (1000 * 60)) / 1000);
-
+  var days = Math.floor((Date.now() - new Date('2024-12-20T00:00:00Z').getTime()) / 86400000);
   document.getElementById('days').textContent = days;
-  document.getElementById('hours').textContent = hours;
-  document.getElementById('minutes').textContent = minutes;
-  document.getElementById('seconds').textContent = seconds;
 }
-
-setInterval(updateUptime, 1000);
 updateUptime();
 </script>
 
