@@ -1,6 +1,6 @@
 ---
 permalink: /services/
-title: "Services"
+title: "Service Archive"
 author_profile: true
 sitemap: false
 noindex: true

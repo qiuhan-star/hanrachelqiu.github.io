@@ -28,11 +28,15 @@ main:
     title_zh: "更多"
     title_ko: "더 보기"
     children:
-      - title: "Awards"
-        title_zh: "获奖"
+      - title: "Honors & Awards"
+        title_zh: "荣誉与获奖"
         title_ko: "수상"
         url: /awards/
-      - title: "Academic Services"
-        title_zh: "学术服务"
-        title_ko: "학술 서비스"
-        url: /services/
+      - title: "Service & Engagement"
+        title_zh: "服务与参与"
+        title_ko: "서비스 및 참여"
+        url: /service/
+      - title: "Personal Portfolio 🔒"
+        title_zh: "个人档案 🔒"
+        title_ko: "개인 포트폴리오 🔒"
+        url: /portfolio/
