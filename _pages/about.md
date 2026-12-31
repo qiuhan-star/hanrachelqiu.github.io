@@ -41,12 +41,13 @@ redirect_from:
   .news-table a{font-weight:600}
   .news-sub{margin:1.1rem 0 0;font-size:.92rem;color:#6b6b5f;font-weight:600;letter-spacing:.03em}
   .home-broad{margin:0}
-  .home-broad-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+  .broad-row{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:0 0 1.1rem}
   @media(max-width:860px){
   .home-hero,.home-cols{grid-template-columns:1fr}
   .hero-card{max-width:320px;margin:0 auto}
   .home-side{border-top:1px solid #e8e4dc;padding-top:1.5rem}
-  .home-broad-cols{grid-template-columns:1fr;gap:0}
+  .broad-row{align-items:flex-start;gap:10px}
+  .broad-row .news-sub{width:100%}
   }
   /* This sheet is included by the home page only. */
   #main > article.page {
@@ -72,10 +73,13 @@ redirect_from:
   #main .hero-actions a {font-size:16px}
   #main .home-cols {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
   #main .home-cols h2:first-child {margin-top:0}
-  /* 第二行：Beyond Academia 通栏，兴趣/语言两栏横排 */
+  /* 第二行：Beyond Academia 通栏，兴趣/语言上下两组、标签内联 */
   #main .home-broad {border-top:1px solid rgba(115,136,126,.28);padding-top:1.7rem;margin-top:.4rem}
   #main .home-broad h2:first-child {margin-top:0}
-  #main .home-broad .tag-pills {margin-bottom:.6rem}
+  #main .broad-row {display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin:0 0 1.1rem}
+  #main .broad-row:last-child {margin-bottom:0}
+  #main .broad-row .news-sub {margin:0;flex:0 0 auto;white-space:nowrap}
+  #main .broad-row .tag-pills {margin:0}
   /* 标题统一墨绿短竖线装饰 */
   #main .home-news h2::before, #main .home-side h2::before, #main .home-broad h2::before {
     content:""; display:inline-block; width:4px; height:.95em; background:#2f5d50;
@@ -189,8 +193,7 @@ redirect_from:
 <section class="home-broad" markdown="1">
 <h2>Beyond Academia</h2>
 <p class="side-note">A firm believer in the transformative power of public service, committed to making a real difference in the community.</p>
-<div class="home-broad-cols">
-<div>
+<div class="broad-row">
 <p class="news-sub">Interests</p>
 <div class="tag-pills">
 <span class="pill alt">💃 Latin Dance</span>
@@ -200,12 +203,11 @@ redirect_from:
 <span class="pill alt">✏️ Sketching</span>
 </div>
 </div>
-<div>
+<div class="broad-row">
 <p class="news-sub">Languages I'm Learning</p>
 <div class="tag-pills">
 <span class="pill alt">🇩🇪 German</span>
 <span class="pill alt">🇧🇷 Portuguese (Brazil)</span>
-</div>
 </div>
 </div>
 </section>
@@ -279,8 +281,7 @@ redirect_from:
 <section class="home-broad" markdown="1">
 <h2>学术之外</h2>
 <p class="side-note">坚信公共服务的力量，希望为社群带来切实的改变。</p>
-<div class="home-broad-cols">
-<div>
+<div class="broad-row">
 <p class="news-sub">兴趣爱好</p>
 <div class="tag-pills">
 <span class="pill alt">💃 拉丁舞</span>
@@ -290,12 +291,11 @@ redirect_from:
 <span class="pill alt">✏️ 速写</span>
 </div>
 </div>
-<div>
+<div class="broad-row">
 <p class="news-sub">正在学的语言</p>
 <div class="tag-pills">
 <span class="pill alt">🇩🇪 德语</span>
 <span class="pill alt">🇧🇷 葡萄牙语（巴西）</span>
-</div>
 </div>
 </div>
 </section>
@@ -369,8 +369,7 @@ redirect_from:
 <section class="home-broad" markdown="1">
 <h2>연구 외 활동</h2>
 <p class="side-note">공공 서비스가 지닌 변화의 힘을 믿으며, 지역사회에 실질적인 변화를 만들고자 합니다.</p>
-<div class="home-broad-cols">
-<div>
+<div class="broad-row">
 <p class="news-sub">취미</p>
 <div class="tag-pills">
 <span class="pill alt">💃 라틴 댄스</span>
@@ -380,12 +379,11 @@ redirect_from:
 <span class="pill alt">✏️ 스케치</span>
 </div>
 </div>
-<div>
+<div class="broad-row">
 <p class="news-sub">배우고 있는 언어</p>
 <div class="tag-pills">
 <span class="pill alt">🇩🇪 독일어</span>
 <span class="pill alt">🇧🇷 브라질 포르투갈어</span>
-</div>
 </div>
 </div>
 </section>
