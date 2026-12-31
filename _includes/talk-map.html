@@ -256,8 +256,9 @@
 <div id="talkMapWrap">
   {% assign talk_items = site.talks | where_exp: "t", "t.lang != 'zh-CN'" %}
   {% assign _past = talk_items | where_exp: "t", "t.date <= site.time" %}
-  {% assign _yrs = _past | map: 'date' | sort %}
-  <p class="talkmap-summary"><strong id="tmPastCount">{{ _past.size }}</strong> <span data-lang="en">Talks &amp; Presentations</span><span data-lang="zh">场报告</span> (<span id="tmYearRange">{{ _yrs.first | date: '%Y' }}–{{ _yrs.last | date: '%Y' }}</span>)<span id="tmUpcomingNote"></span></p>
+  {% assign _presented = _past | where_exp: "t", "t.role != 'accepted'" %}
+  {% assign _yrs = _presented | map: 'date' | sort %}
+  <p class="talkmap-summary"><strong id="tmPastCount">{{ _presented.size }}</strong> <span data-lang="en">presentations</span><span data-lang="zh">场报告</span> (<span id="tmYearRange">{{ _yrs.first | date: '%Y' }}–{{ _yrs.last | date: '%Y' }}</span>)<span id="tmUpcomingNote"></span></p>
 
   <div class="tm-bar">
     <div class="talkmap-seg" id="talkMapSeg">
@@ -270,14 +271,13 @@
         <button class="tm-drop-btn" id="tmFilterBtn" title="Filter by year / location / type">▾ Filter</button>
         <div class="tm-drop-menu" id="tmFilterMenu"></div>
       </div>
-      <button class="tm-drop-btn tm-jtool" id="tmSortBtn" data-show="journey" title="Sort order"><span class="lbl">Newest</span></button>
-      <button class="tm-drop-btn tm-jtool" id="tmExpandBtn" data-show="journey" title="Expand / collapse all"><span class="lbl">Expand all</span></button>
-      <button class="tm-drop-btn" id="tmPrintBtn" title="Print / PDF"><svg class="export-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg> <span data-lang="en">Print</span><span data-lang="zh">打印</span></button>
-      <div class="tm-drop" id="tmExportWrap">
-        <button class="tm-drop-btn tm-ghost" id="tmExportBtn" title="Export options"><svg class="export-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> <span data-lang="en">Export</span><span data-lang="zh">导出</span> ▾</button>
+      <div class="tm-drop" id="tmMoreWrap">
+        <button class="tm-drop-btn tm-ghost" id="tmMoreBtn" title="More options"><span data-lang="en">More ▾</span><span data-lang="zh">更多 ▾</span></button>
         <div class="tm-drop-menu">
+          <button class="tm-drop-item tm-jtool" id="tmSortBtn" data-show="journey" title="Sort order"><span class="lbl">Newest</span></button>
+          <button class="tm-drop-item tm-jtool" id="tmExpandBtn" data-show="journey" title="Expand / collapse all"><span class="lbl">Expand all</span></button>
+          <button class="tm-drop-item" id="tmPrintBtn" title="Print / PDF"><svg class="export-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg> <span data-lang="en">Print</span><span data-lang="zh">打印</span></button>
           <button class="tm-drop-item" data-act="pdf"><span data-lang="en">Export PDF</span><span data-lang="zh">导出 PDF</span></button>
-          <button class="tm-drop-item" data-act="zip" disabled><span data-lang="en">Download All</span><span data-lang="zh">下载全部</span></button>
         </div>
       </div>
     </div>
@@ -329,6 +329,8 @@ var talksData = [
 var TODAY = (function(){ var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); })();
 var upcomingTalks = talksData.filter(function(t){ return t.date > TODAY; }).sort(function(a, b){ return a.date < b.date ? -1 : 1; });
 var pastTalks = talksData.filter(function(t){ return t.date <= TODAY; });
+/* stats count only actually-presented talks; role:'accepted' (e.g. withdrawn dg.o 2024) excluded */
+var presentedTalks = pastTalks.filter(function(t){ return t.role !== 'accepted'; });
 var geoTalks = talksData.filter(function(t){ return !t.hide_on_map && t.date <= TODAY; });
 
 var isZh = (document.documentElement.getAttribute('data-lang') || 'en') === 'zh';
@@ -537,7 +539,7 @@ function renderWall(){
     byCountry[countryEn][cityEn].push(t);
   });
   var html = '<div class="talkmap-stat">'
-    + '<div class="box"><div class="n">' + pastTalks.length + '</div><div class="l">' + (isZh ? '场报告' : 'talks') + '</div></div>'
+    + '<div class="box"><div class="n">' + presentedTalks.length + '</div><div class="l">' + (isZh ? '场报告' : 'talks') + '</div></div>'
     + '<div class="box"><div class="n">' + Object.keys(byCityGlobal).length + '</div><div class="l">' + (isZh ? '座城市' : 'cities') + '</div></div>'
     + '<div class="box"><div class="n">' + Object.keys(byVenue).length + '</div><div class="l">' + (isZh ? '所机构' : 'institutions') + '</div></div>'
     + '</div>';
@@ -651,11 +653,12 @@ function renderJourney(){
 
 /* summary line: past count and its year range only; upcoming noted separately */
 function renderSummary(){
+  var presented = pastTalks.filter(function(t){ return t.role !== 'accepted'; });
   var pc = document.getElementById('tmPastCount');
-  if(pc){ pc.textContent = pastTalks.length; }
+  if(pc){ pc.textContent = presented.length; }
   var yr = document.getElementById('tmYearRange');
-  if(yr && pastTalks.length){
-    var ys = pastTalks.map(function(t){ return t.date.slice(0,4); }).sort();
+  if(yr && presented.length){
+    var ys = presented.map(function(t){ return t.date.slice(0,4); }).sort();
     yr.textContent = ys[0] + '–' + ys[ys.length-1];
   }
   var un = document.getElementById('tmUpcomingNote');
@@ -751,7 +754,7 @@ document.getElementById('tmPrintBtn').addEventListener('click', printTalks);
 /* ---- Filter dropdown (concrete values grouped by Year / Location / Type) ---- */
 var tmFilterWrap = document.getElementById('tmFilterWrap');
 var tmFilterMenu = document.getElementById('tmFilterMenu');
-var tmExportWrap = document.getElementById('tmExportWrap');
+var tmMoreWrap = document.getElementById('tmMoreWrap');
 function tmCloseAllDrops(){ document.querySelectorAll('.tm-drop.open').forEach(function(d){ d.classList.remove('open'); }); }
 function tmToggleDrop(wrap, e){ e.stopPropagation(); var wasOpen = wrap.classList.contains('open'); tmCloseAllDrops(); if(!wasOpen) wrap.classList.add('open'); }
 function buildFilterMenu(){
@@ -790,10 +793,10 @@ tmFilterMenu.addEventListener('click', function(e){
   applyFilter(b.getAttribute('data-facet'), b.getAttribute('data-v'));
   tmCloseAllDrops();
 });
-/* export dropdown */
-document.getElementById('tmExportBtn').addEventListener('click', function(e){ tmToggleDrop(tmExportWrap, e); });
-tmExportWrap.querySelector('.tm-drop-menu').addEventListener('click', function(e){
-  var b=e.target.closest('button[data-act]'); if(!b) return;
+/* More dropdown: Print / Export PDF handled here; Sort & Expand keep their own listeners above and just close the menu */
+document.getElementById('tmMoreBtn').addEventListener('click', function(e){ tmToggleDrop(tmMoreWrap, e); });
+tmMoreWrap.querySelector('.tm-drop-menu').addEventListener('click', function(e){
+  var b=e.target.closest('button'); if(!b) return;
   e.stopPropagation();
   if(b.getAttribute('data-act')==='pdf'){ printTalks(); }
   tmCloseAllDrops();

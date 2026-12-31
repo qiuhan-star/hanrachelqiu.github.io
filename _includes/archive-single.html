@@ -68,10 +68,12 @@
       {% if post.paperurl %}<a class="pub-btn" href="{{ post.paperurl }}" download><i class="fas fa-file-pdf" aria-hidden="true"></i> {{ site.data.ui-text[page.lang].pub_pdf_label | default: site.data.ui-text[site.locale].pub_pdf_label | default: "PDF" }}</a>{% endif %}
       {% if post.viewpaperurl %}<a class="pub-btn primary" href="{{ post.viewpaperurl }}"><i class="fas fa-link" aria-hidden="true"></i> {{ site.data.ui-text[page.lang].pub_doi_label | default: site.data.ui-text[site.locale].pub_doi_label | default: "DOI" }}</a>{% endif %}
       {% if post.videoabstracturl %}<a class="pub-btn" href="{{ post.videoabstracturl }}" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i> {% if page.lang == 'zh-CN' %}视频摘要{% else %}Video Abstract{% endif %}</a>{% endif %}
-      {% if post.newsletterurl %}<a class="pub-btn" href="{{ post.newsletterurl }}" target="_blank" rel="noopener"><i class="fas fa-envelope-open-text" aria-hidden="true"></i> {% if page.lang == 'zh-CN' %}期刊通讯{% else %}Newsletter{% endif %}</a>{% endif %}
-      {% if post.featureurl %}<a class="pub-btn" href="{{ post.featureurl }}" target="_blank" rel="noopener"><i class="fas fa-bullhorn" aria-hidden="true"></i> {% if page.lang == 'zh-CN' %}期刊推荐{% else %}Journal Feature{% endif %}</a>{% endif %}
-      {% if post.interviewurl %}<a class="pub-btn" href="{{ post.interviewurl }}" target="_blank" rel="noopener"><i class="fas fa-comment" aria-hidden="true"></i> {% if page.lang == 'zh-CN' %}作者专访{% else %}Author Interview{% endif %}</a>{% endif %}
     </div>
+    {% if post.newsletterurl or post.featureurl or post.interviewurl %}
+    <div class="pub-extra">
+      {% if post.newsletterurl %}<a href="{{ post.newsletterurl }}" target="_blank" rel="noopener">{% if page.lang == 'zh-CN' %}期刊通讯{% else %}Newsletter{% endif %}</a>{% endif %}{% if post.featureurl %}{% if post.newsletterurl %} · {% endif %}<a href="{{ post.featureurl }}" target="_blank" rel="noopener">{% if page.lang == 'zh-CN' %}期刊推荐{% else %}Journal Feature{% endif %}</a>{% endif %}{% if post.interviewurl %}{% if post.newsletterurl or post.featureurl %} · {% endif %}<a href="{{ post.interviewurl }}" target="_blank" rel="noopener">{% if page.lang == 'zh-CN' %}作者专访{% else %}Author Interview{% endif %}</a>{% endif %}
+    </div>
+    {% endif %}
     {% endif %}
 
   </article>

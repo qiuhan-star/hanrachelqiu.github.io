@@ -93,7 +93,7 @@ layout: compress
         display: flex; flex-direction: column; align-items: center; gap: 6px;
         color: var(--preloader-muted); font-size: 0.82rem; letter-spacing: 0.12em;
         opacity: 0; z-index: 2;
-        animation: hqHintIn 0.8s ease 2.6s forwards, hqFloatY 2.4s ease-in-out 3.4s infinite;
+        animation: hqHintIn 0.5s ease 0.9s forwards, hqFloatY 2.4s ease-in-out 1.4s infinite;
       }
       @keyframes hqHintIn { to { opacity: 1; } }
       @keyframes hqFloatY { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, 6px); } }
@@ -469,6 +469,10 @@ layout: compress
       /* 主按钮收敛为 Slate 墨灰（亮色 #0F172A 白字；暗色反转见下方覆盖） */
       .pub-btn.primary { color: #fff; background: #0f172a; border-color: #0f172a; }
       .pub-btn.primary:hover { background: #334155; border-color: #334155; color: #fff; }
+      /* 二级链接行：Newsletter / Journal Feature / Author Interview 降级为纯文字链接 */
+      .pub-extra { font-size: .85rem; margin-top: 6px; }
+      .pub-extra a { color: var(--accent); text-decoration: none; }
+      .pub-extra a:hover { text-decoration: underline; }
       /* 收回列表项右留白，让论文卡片吃满内容区（仅 Publications 生效，不影响 Talks 等页） */
       .list__item:has(.pub-card) { padding-right: 0; }
       .pub-card { width: 100%; box-sizing: border-box; }
@@ -564,7 +568,7 @@ layout: compress
       <div class="preloader-divider"></div>
       <div class="preloader-tagline">Thinking in constellations, acting in communities.</div>
       <div class="enter-hint" aria-hidden="true">
-        <span>下滑进入</span>
+        <span data-lang="en">Scroll to explore ↓</span><span data-lang="zh">下滑进入</span><span data-lang="ko">아래로 스크롤</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
       </div>
     </div>
@@ -587,7 +591,7 @@ layout: compress
       /* ===== 站点开屏动画：刷新/首次访问/站外进入播放，站内链接跳转不播放；蝴蝶代码不变 ===== */
       (function () {
         var PRELOADER_TEXT = "Han (Rachel) Qiu";
-        var CURTAIN_MS = 950, HARD_CAP_MS = 3000;
+        var CURTAIN_MS = 950, HARD_CAP_MS = 1500;
 
         var preloader = document.getElementById('preloader');
         if (!preloader) return;

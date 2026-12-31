@@ -11,6 +11,15 @@ redirect_from:
 {% include base_path %}
 
 <style>
+  /* CV 用 archive 布局：主题渲染的 h1.page__title 直接位于 .archive 下（与 single 布局的
+     .page__inner-wrap > header 结构不同），按本页实际结构隐藏，改用下方三语 loc-title */
+  #main .archive > .page__title{display:none}
+  .loc-title{margin:0 0 .8em}
+</style>
+
+<h1 class="loc-title"><span data-lang="en">Curriculum Vitae</span><span data-lang="zh">履历</span><span data-lang="ko">이력서</span></h1>
+
+<style>
   .cv-hero { margin: 0 0 1.75rem 0; }
   .cv-sub { margin: 0 0 1.1rem 0; color: var(--text-secondary, #555); font-size: 1.02rem; }
   .cv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 .8rem 0; }
