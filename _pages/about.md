@@ -145,7 +145,8 @@ redirect_from:
 <p>Welcome! I am a Ph.D. Candidate in Public Administration at the <a href="https://www.spa.zju.edu.cn/">School of Public Affairs</a>, <a href="https://www.zju.edu.cn/">Zhejiang University</a>, where I am fortunate to be advised by <a href="https://mypage.zju.edu.cn/en/0022142">Professor Zhongsheng Wu</a>.</p>
 <p>I earned my master's degree in Administrative Management from the <a href="https://spa.xmu.edu.cn/">School of Public Affairs</a>, <a href="https://www.xmu.edu.cn/">Xiamen University</a>, under the supervision of <a href="https://spa.xmu.edu.cn/info/1237/3095.htm">Professor Wenxuan Yu</a>.</p>
 <p>I earned dual bachelor's degrees in Public Service &amp; Public Policy from <a href="https://www.asu.edu/">Arizona State University</a> and Public Administration from <a href="https://www.hainanu.edu.cn/">Hainan University</a> in 2022, where I was advised by <a href="https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm">Professor Haiying Lin</a>.</p>
-<p>My research focuses on public and nonprofit management, with particular interests in volunteer retention, citizen participation, and government accountability. I use survey and field experiments, alongside computational methods, to examine how institutions and organizations shape individual behavior and public service delivery.</p>
+<p>I study how public and nonprofit organizations mobilize and sustain citizen participation in public service delivery. My research examines how incentives, information, and organizational arrangements shape volunteering, charitable giving, and co-production.</p>
+<p>Grounded in behavioral public administration, I combine survey and field experiments with computational methods to investigate individual behavior and organizational responses, with particular interests in volunteer retention and government accountability.</p>
 <p>I welcome opportunities for international research collaboration and academic exchange.</p>
 <div class="hero-actions">
 <a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 View CV</a>
@@ -233,7 +234,8 @@ redirect_from:
 <p>你好！我是邱涵（Han Qiu），英文名 Rachel。现为<a href="https://www.zju.edu.cn/">浙江大学</a><a href="https://www.spa.zju.edu.cn/">公共管理学院</a>行政管理专业博士研究生，导师为<a href="https://mypage.zju.edu.cn/en/0022142">吴中盛教授</a>。</p>
 <p>硕士阶段就读于<a href="https://www.xmu.edu.cn/">厦门大学</a><a href="https://spa.xmu.edu.cn/">公共事务学院</a>行政管理专业，导师为<a href="https://spa.xmu.edu.cn/info/1237/3095.htm">于文轩教授</a>。</p>
 <p>2022 年获<a href="https://www.asu.edu/">亚利桑那州立大学</a>公共服务与公共政策理学学士与<a href="https://www.hainanu.edu.cn/">海南大学</a>行政管理文学学士；海南大学期间，导师为<a href="https://haitc.hainanu.edu.cn/cslm/jzyg/szdw/xzgl.htm">林海英教授</a>。</p>
-<p>我的研究聚焦公共与非营利组织管理，尤其关注志愿者留存、公民参与与政府问责。我运用调查与田野实验，结合计算方法，考察制度与组织如何塑造个体行为与公共服务供给。</p>
+<p>我研究公共与非营利组织如何动员并维系公民参与公共服务供给。我的研究考察激励、信息与组织安排如何塑造志愿服务、慈善捐赠与协同生产。</p>
+<p>我以行为公共管理学为基础，结合调查与田野实验以及计算方法，探究个体行为与组织响应，尤其关注志愿者留存与政府问责。</p>
 <p>欢迎国际研究合作与学术交流的机会。</p>
 <div class="hero-actions">
 <a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 查看简历</a>
@@ -321,7 +323,8 @@ redirect_from:
 <p>안녕하세요! 저는 한치우(邱涵, Han Qiu)라고 합니다. 영어 이름은 Rachel입니다. 현재 저장대학교(浙江大学) 공공관리대학(公共管理学院) 행정관리 전공 박사과정에 재학 중이며, 우중성(吴中盛) 교수의 지도를 받고 있습니다.</p>
 <p>샤먼대학교(厦门大学) 공공사무학원(公共事务学院)에서 행정관리(Administrative Management) 석사 학위를 받았으며, 위원쉬안(于文轩) 교수의 지도를 받았습니다.</p>
 <p>애리조나 주립대학교(Arizona State University, 2022)에서 공공서비스 및 공공정책 학사, 하이난대학교(海南大学, 2022)에서 행정관리 학사 학위를 받았으며, 지도교수는 린하이잉(林海英) 교수였습니다.</p>
-<p>제 연구는 공공 및 비영리 조직 관리에 초점을 두고 있으며, 특히 자원봉사자 유지, 시민 참여, 정부 책무성에 큰 관심을 가지고 있습니다. 설문·현장 실험과 계산 방법을 활용하여 제도와 조직이 개인 행동과 공공서비스 제공을 어떻게 형성하는지를 분석합니다.</p>
+<p>저는 공공·비영리 조직이 공공서비스 전달에서 시민 참여를 어떻게 동원하고 지속시키는지 연구합니다. 인센티브, 정보, 조직적 요소가 자원봉사, 자선 기부, 협동 생산(co-production)을 어떻게 형성하는지를 분석합니다.</p>
+<p>행동공공행정학에 기반하여 설문·현장 실험과 계산 방법을 결합해 개인 행동과 조직의 대응을 탐구하며, 특히 자원봉사자 유지와 정부 책무성에 큰 관심을 가지고 있습니다.</p>
 <p>국제 연구 협력과 학술 교류의 기회를 언제든 환영합니다.</p>
 <div class="hero-actions">
 <a class="btn-hero" href="{{ '/cv/' | absolute_url }}">📄 이력서 보기</a>
